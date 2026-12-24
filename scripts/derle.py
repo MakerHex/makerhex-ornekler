@@ -19,6 +19,18 @@ KARTLAR = {
 }
 
 
+def kirp_ve_yaz(kaynak, hedef):
+    """Birleşik ESP32 görüntüsü flash boyutuna (4 MB) 0xFF ile doldurulmuş gelir.
+    Sondaki boş kısım kırpılır (4 KB sınırına yuvarlanır): indirme ve yazma 3 kat kısalır.
+    Kırpılan bölge yalnız boş dosya sistemi alanıdır; uygulama, bölüm tablosu ve önyükleyici aynen kalır."""
+    with open(kaynak, "rb") as f:
+        veri = f.read()
+    uzunluk = len(veri.rstrip(b"\xff"))
+    uzunluk = min(len(veri), (uzunluk + 4095) // 4096 * 4096)
+    with open(hedef, "wb") as f:
+        f.write(veri[:uzunluk])
+
+
 def katalog_oku():
     with open(os.path.join(KOK, "katalog", "katalog.json"), encoding="utf-8") as f:
         return json.load(f)
@@ -54,7 +66,10 @@ def derle(args):
             print(f"HATA {ex['id']}: {k['desen']} üretilmedi: {os.listdir(gecici)}", flush=True)
             continue
         hedef = os.path.join(cikis, f"{ex['id']}.{k['uzanti']}")
-        shutil.copyfile(bulunan[0], hedef)
+        if bulunan[0].endswith(".merged.bin"):
+            kirp_ve_yaz(bulunan[0], hedef)
+        else:
+            shutil.copyfile(bulunan[0], hedef)
         boyut = next((s for s in sonuc.stdout.splitlines() if "Sketch uses" in s), "")
         rapor.append(f"{ex['id']}\t{os.path.getsize(hedef)}\t{boyut.strip()}")
         print(f"OK   {ex['id']}  {boyut.strip()}", flush=True)
