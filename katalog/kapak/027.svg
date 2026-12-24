@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" font-family="Segoe UI,Roboto,Arial,sans-serif">
+<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#b8860b"/><stop offset="1" stop-color="#5c3d0a"/></linearGradient></defs>
+<rect width="640" height="360" fill="url(#g)"/>
+<text x="40" y="70" fill="#ffffffaa" font-size="22" font-weight="700">027</text>
+<g transform="translate(470,130)"><rect x="-35" y="-85" width="70" height="170" rx="16" fill="#222" stroke="#fff" stroke-width="5"/><circle cx="0" cy="-48" r="20" fill="#ff4d4d"/><circle cx="0" cy="0" r="20" fill="#ffd43b"/><circle cx="0" cy="48" r="20" fill="#51cf66"/></g>
+<text x="40" y="290" fill="#fff" font-size="34" font-weight="700">Sınıf için CO₂ trafik lambası</text>
+<text x="40" y="326" fill="#e6f2ee" font-size="17">Yeşil: hava temiz. Sarı: pencereyi açmayı düşün. Kırmızı:…</text></svg>

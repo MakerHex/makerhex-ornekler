@@ -1,0 +1,113 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1904 576" font-family="Segoe UI,Roboto,Arial,sans-serif">
+<rect width="1904" height="576" fill="#ffffff"/>
+<rect x="20.0" y="20" width="275.4" height="110" rx="12" fill="#3b6fb6"/>
+<text x="157.7" y="54" fill="#fff" font-size="17" font-weight="700" text-anchor="middle">PIR</text>
+<rect x="319.4" y="20" width="183.6" height="110" rx="12" fill="#3b6fb6"/>
+<text x="411.2" y="54" fill="#fff" font-size="17" font-weight="700" text-anchor="middle">Kapı anahtarı</text>
+<rect x="526.9" y="20" width="275.4" height="110" rx="12" fill="#3b6fb6"/>
+<text x="664.6" y="54" fill="#fff" font-size="17" font-weight="700" text-anchor="middle">DHT11</text>
+<rect x="826.3" y="20" width="367.2" height="110" rx="12" fill="#3b6fb6"/>
+<text x="1009.9" y="54" fill="#fff" font-size="17" font-weight="700" text-anchor="middle">PN532 + OLED</text>
+<rect x="1217.5" y="20" width="367.2" height="110" rx="12" fill="#3b6fb6"/>
+<text x="1401.1" y="54" fill="#fff" font-size="17" font-weight="700" text-anchor="middle">2&#x27;li röle</text>
+<rect x="1608.6" y="20" width="275.4" height="110" rx="12" fill="#3b6fb6"/>
+<text x="1746.3" y="54" fill="#fff" font-size="17" font-weight="700" text-anchor="middle">Buzzer</text>
+<rect x="20" y="436" width="1864" height="120" rx="12" fill="#1f2a4d"/>
+<text x="952.0" y="518" fill="#fff" font-size="19" font-weight="700" text-anchor="middle">ESP32-C3 SuperMini</text>
+<text x="952.0" y="542" fill="#c9d3e6" font-size="12.5" text-anchor="middle">Pinlerin karttaki sırası farklıdır; kartın üstünde yazan adlara bak.</text>
+<text x="88.8" y="114" fill="#fff" font-size="12.5" font-weight="600" text-anchor="middle">VCC</text>
+<rect x="84.8" y="130" width="8" height="14" fill="#9aa3ad"/>
+<path d="M88.8,144 L88.8,158 L113.2,158 L113.2,442" fill="none" stroke="#f77f00" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="81.2" y="448" width="64.0" height="30" rx="6" fill="#ffd166"/>
+<text x="113.2" y="468" fill="#1f2a4d" font-size="13" font-weight="700" text-anchor="middle">5V</text>
+<text x="157.7" y="114" fill="#fff" font-size="12.5" font-weight="600" text-anchor="middle">OUT</text>
+<rect x="153.7" y="130" width="8" height="14" fill="#9aa3ad"/>
+<path d="M157.7,144 L157.7,172 L206.4,172 L206.4,442" fill="none" stroke="#f0a500" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="174.4" y="448" width="64.0" height="30" rx="6" fill="#ffd166"/>
+<text x="206.4" y="468" fill="#1f2a4d" font-size="13" font-weight="700" text-anchor="middle">3</text>
+<text x="226.5" y="114" fill="#fff" font-size="12.5" font-weight="600" text-anchor="middle">GND</text>
+<rect x="222.5" y="130" width="8" height="14" fill="#9aa3ad"/>
+<path d="M226.5,144 L226.5,186 L299.6,186 L299.6,442" fill="none" stroke="#222222" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="267.6" y="448" width="64.0" height="30" rx="6" fill="#ffd166"/>
+<text x="299.6" y="468" fill="#1f2a4d" font-size="13" font-weight="700" text-anchor="middle">G</text>
+<text x="380.6" y="114" fill="#fff" font-size="12.5" font-weight="600" text-anchor="middle">Uç 1</text>
+<rect x="376.6" y="130" width="8" height="14" fill="#9aa3ad"/>
+<path d="M380.6,144 L380.6,200 L392.8,200 L392.8,442" fill="none" stroke="#1d70b8" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="360.8" y="448" width="64.0" height="30" rx="6" fill="#ffd166"/>
+<text x="392.8" y="468" fill="#1f2a4d" font-size="13" font-weight="700" text-anchor="middle">10</text>
+<text x="441.8" y="114" fill="#fff" font-size="12.5" font-weight="600" text-anchor="middle">Uç 2</text>
+<rect x="437.8" y="130" width="8" height="14" fill="#9aa3ad"/>
+<path d="M441.8,144 L441.8,214 L486.0,214 L486.0,442" fill="none" stroke="#222222" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="454.0" y="448" width="64.0" height="30" rx="6" fill="#ffd166"/>
+<text x="486.0" y="468" fill="#1f2a4d" font-size="13" font-weight="700" text-anchor="middle">G</text>
+<text x="595.8" y="114" fill="#fff" font-size="12.5" font-weight="600" text-anchor="middle">VCC</text>
+<rect x="591.8" y="130" width="8" height="14" fill="#9aa3ad"/>
+<path d="M595.8,144 L595.8,228 L579.2,228 L579.2,442" fill="none" stroke="#d62828" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="547.2" y="448" width="64.0" height="30" rx="6" fill="#ffd166"/>
+<text x="579.2" y="468" fill="#1f2a4d" font-size="13" font-weight="700" text-anchor="middle">3.3</text>
+<text x="664.6" y="114" fill="#fff" font-size="12.5" font-weight="600" text-anchor="middle">DATA</text>
+<rect x="660.6" y="130" width="8" height="14" fill="#9aa3ad"/>
+<path d="M664.6,144 L664.6,242 L672.4,242 L672.4,442" fill="none" stroke="#2a9d3f" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="640.4" y="448" width="64.0" height="30" rx="6" fill="#ffd166"/>
+<text x="672.4" y="468" fill="#1f2a4d" font-size="13" font-weight="700" text-anchor="middle">4</text>
+<text x="733.5" y="114" fill="#fff" font-size="12.5" font-weight="600" text-anchor="middle">GND</text>
+<rect x="729.5" y="130" width="8" height="14" fill="#9aa3ad"/>
+<path d="M733.5,144 L733.5,256 L765.6,256 L765.6,442" fill="none" stroke="#222222" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="733.6" y="448" width="64.0" height="30" rx="6" fill="#ffd166"/>
+<text x="765.6" y="468" fill="#1f2a4d" font-size="13" font-weight="700" text-anchor="middle">G</text>
+<text x="899.7" y="114" fill="#fff" font-size="12.5" font-weight="600" text-anchor="middle">VCC</text>
+<rect x="895.7" y="130" width="8" height="14" fill="#9aa3ad"/>
+<path d="M899.7,144 L899.7,270 L858.8,270 L858.8,442" fill="none" stroke="#d62828" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="826.8" y="448" width="64.0" height="30" rx="6" fill="#ffd166"/>
+<text x="858.8" y="468" fill="#1f2a4d" font-size="13" font-weight="700" text-anchor="middle">3.3</text>
+<text x="973.2" y="114" fill="#fff" font-size="12.5" font-weight="600" text-anchor="middle">GND</text>
+<rect x="969.2" y="130" width="8" height="14" fill="#9aa3ad"/>
+<path d="M973.2,144 L973.2,284 L952.0,284 L952.0,442" fill="none" stroke="#222222" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="920.0" y="448" width="64.0" height="30" rx="6" fill="#ffd166"/>
+<text x="952.0" y="468" fill="#1f2a4d" font-size="13" font-weight="700" text-anchor="middle">G</text>
+<text x="1046.6" y="114" fill="#fff" font-size="12.5" font-weight="600" text-anchor="middle">SDA</text>
+<rect x="1042.6" y="130" width="8" height="14" fill="#9aa3ad"/>
+<path d="M1046.6,144 L1046.6,298 L1045.2,298 L1045.2,442" fill="none" stroke="#7b2cbf" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="1013.2" y="448" width="64.0" height="30" rx="6" fill="#ffd166"/>
+<text x="1045.2" y="468" fill="#1f2a4d" font-size="13" font-weight="700" text-anchor="middle">8</text>
+<text x="1120.0" y="114" fill="#fff" font-size="12.5" font-weight="600" text-anchor="middle">SCL</text>
+<rect x="1116.0" y="130" width="8" height="14" fill="#9aa3ad"/>
+<path d="M1120.0,144 L1120.0,312 L1138.4,312 L1138.4,442" fill="none" stroke="#f0a500" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="1106.4" y="448" width="64.0" height="30" rx="6" fill="#ffd166"/>
+<text x="1138.4" y="468" fill="#1f2a4d" font-size="13" font-weight="700" text-anchor="middle">9</text>
+<text x="1290.9" y="114" fill="#fff" font-size="12.5" font-weight="600" text-anchor="middle">VCC</text>
+<rect x="1286.9" y="130" width="8" height="14" fill="#9aa3ad"/>
+<path d="M1290.9,144 L1290.9,326 L1231.6,326 L1231.6,442" fill="none" stroke="#f77f00" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="1199.6" y="448" width="64.0" height="30" rx="6" fill="#ffd166"/>
+<text x="1231.6" y="468" fill="#1f2a4d" font-size="13" font-weight="700" text-anchor="middle">5V</text>
+<text x="1364.3" y="114" fill="#fff" font-size="12.5" font-weight="600" text-anchor="middle">GND</text>
+<rect x="1360.3" y="130" width="8" height="14" fill="#9aa3ad"/>
+<path d="M1364.3,144 L1364.3,340 L1324.8,340 L1324.8,442" fill="none" stroke="#222222" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="1292.8" y="448" width="64.0" height="30" rx="6" fill="#ffd166"/>
+<text x="1324.8" y="468" fill="#1f2a4d" font-size="13" font-weight="700" text-anchor="middle">G</text>
+<text x="1437.8" y="114" fill="#fff" font-size="12.5" font-weight="600" text-anchor="middle">IN1 (lamba)</text>
+<rect x="1433.8" y="130" width="8" height="14" fill="#9aa3ad"/>
+<path d="M1437.8,144 L1437.8,354 L1418.0,354 L1418.0,442" fill="none" stroke="#1d70b8" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="1386.0" y="448" width="64.0" height="30" rx="6" fill="#ffd166"/>
+<text x="1418.0" y="468" fill="#1f2a4d" font-size="13" font-weight="700" text-anchor="middle">7</text>
+<text x="1511.2" y="114" fill="#fff" font-size="12.5" font-weight="600" text-anchor="middle">IN2 (fan)</text>
+<rect x="1507.2" y="130" width="8" height="14" fill="#9aa3ad"/>
+<path d="M1511.2,144 L1511.2,368 L1511.2,368 L1511.2,442" fill="none" stroke="#2a9d3f" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="1479.2" y="448" width="64.0" height="30" rx="6" fill="#ffd166"/>
+<text x="1511.2" y="468" fill="#1f2a4d" font-size="13" font-weight="700" text-anchor="middle">5</text>
+<text x="1677.5" y="114" fill="#fff" font-size="12.5" font-weight="600" text-anchor="middle">VCC</text>
+<rect x="1673.5" y="130" width="8" height="14" fill="#9aa3ad"/>
+<path d="M1677.5,144 L1677.5,382 L1604.4,382 L1604.4,442" fill="none" stroke="#d62828" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="1572.4" y="448" width="64.0" height="30" rx="6" fill="#ffd166"/>
+<text x="1604.4" y="468" fill="#1f2a4d" font-size="13" font-weight="700" text-anchor="middle">3.3</text>
+<text x="1746.3" y="114" fill="#fff" font-size="12.5" font-weight="600" text-anchor="middle">I/O</text>
+<rect x="1742.3" y="130" width="8" height="14" fill="#9aa3ad"/>
+<path d="M1746.3,144 L1746.3,396 L1697.6,396 L1697.6,442" fill="none" stroke="#7b2cbf" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="1665.6" y="448" width="64.0" height="30" rx="6" fill="#ffd166"/>
+<text x="1697.6" y="468" fill="#1f2a4d" font-size="13" font-weight="700" text-anchor="middle">6</text>
+<text x="1815.2" y="114" fill="#fff" font-size="12.5" font-weight="600" text-anchor="middle">GND</text>
+<rect x="1811.2" y="130" width="8" height="14" fill="#9aa3ad"/>
+<path d="M1815.2,144 L1815.2,410 L1790.8,410 L1790.8,442" fill="none" stroke="#222222" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="1758.8" y="448" width="64.0" height="30" rx="6" fill="#ffd166"/>
+<text x="1790.8" y="468" fill="#1f2a4d" font-size="13" font-weight="700" text-anchor="middle">G</text>
+</svg>

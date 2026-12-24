@@ -1,0 +1,84 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 2040 506" font-family="Segoe UI,Roboto,Arial,sans-serif">
+<rect width="2040" height="506" fill="#ffffff"/>
+<rect x="20.0" y="20" width="413.1" height="110" rx="12" fill="#3b6fb6"/>
+<text x="226.6" y="54" fill="#fff" font-size="17" font-weight="700" text-anchor="middle">AM2301</text>
+<rect x="457.1" y="20" width="413.1" height="110" rx="12" fill="#3b6fb6"/>
+<text x="663.7" y="54" fill="#fff" font-size="17" font-weight="700" text-anchor="middle">Toprak sensörü</text>
+<rect x="894.3" y="20" width="550.9" height="110" rx="12" fill="#3b6fb6"/>
+<text x="1169.7" y="54" fill="#fff" font-size="17" font-weight="700" text-anchor="middle">BH1750 + OLED</text>
+<rect x="1469.1" y="20" width="550.9" height="110" rx="12" fill="#3b6fb6"/>
+<text x="1744.6" y="54" fill="#fff" font-size="17" font-weight="700" text-anchor="middle">2&#x27;li röle</text>
+<rect x="20" y="366" width="2000" height="120" rx="12" fill="#1f2a4d"/>
+<text x="1020.0" y="448" fill="#fff" font-size="19" font-weight="700" text-anchor="middle">Raspberry Pi Pico 2 W</text>
+<text x="1020.0" y="472" fill="#c9d3e6" font-size="12.5" text-anchor="middle">Pinlerin karttaki sırası farklıdır; kartın üstünde yazan adlara bak.</text>
+<text x="123.3" y="114" fill="#fff" font-size="12.5" font-weight="600" text-anchor="middle">VCC</text>
+<rect x="119.3" y="130" width="8" height="14" fill="#9aa3ad"/>
+<path d="M123.3,144 L123.3,158 L153.3,158 L153.3,372" fill="none" stroke="#d62828" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="84.4" y="378" width="137.8" height="30" rx="6" fill="#ffd166"/>
+<text x="153.3" y="398" fill="#1f2a4d" font-size="11" font-weight="700" text-anchor="middle">3V3(OUT) (pin 36)</text>
+<text x="226.6" y="114" fill="#fff" font-size="12.5" font-weight="600" text-anchor="middle">DATA</text>
+<rect x="222.6" y="130" width="8" height="14" fill="#9aa3ad"/>
+<path d="M226.6,144 L226.6,172 L286.7,172 L286.7,372" fill="none" stroke="#f0a500" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="232.6" y="378" width="108.2" height="30" rx="6" fill="#ffd166"/>
+<text x="286.7" y="398" fill="#1f2a4d" font-size="11" font-weight="700" text-anchor="middle">GP14 (pin 19)</text>
+<text x="329.9" y="114" fill="#fff" font-size="12.5" font-weight="600" text-anchor="middle">GND</text>
+<rect x="325.9" y="130" width="8" height="14" fill="#9aa3ad"/>
+<path d="M329.9,144 L329.9,186 L420.0,186 L420.0,372" fill="none" stroke="#222222" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="369.6" y="378" width="100.8" height="30" rx="6" fill="#ffd166"/>
+<text x="420.0" y="398" fill="#1f2a4d" font-size="11" font-weight="700" text-anchor="middle">GND (pin 38)</text>
+<text x="560.4" y="114" fill="#fff" font-size="12.5" font-weight="600" text-anchor="middle">AOUT</text>
+<rect x="556.4" y="130" width="8" height="14" fill="#9aa3ad"/>
+<path d="M560.4,144 L560.4,200 L553.3,200 L553.3,372" fill="none" stroke="#1d70b8" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="499.2" y="378" width="108.2" height="30" rx="6" fill="#ffd166"/>
+<text x="553.3" y="398" fill="#1f2a4d" font-size="11" font-weight="700" text-anchor="middle">GP26 (pin 31)</text>
+<text x="663.7" y="114" fill="#fff" font-size="12.5" font-weight="600" text-anchor="middle">VCC</text>
+<rect x="659.7" y="130" width="8" height="14" fill="#9aa3ad"/>
+<path d="M663.7,144 L663.7,214 L686.7,214 L686.7,372" fill="none" stroke="#d62828" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="617.8" y="378" width="137.8" height="30" rx="6" fill="#ffd166"/>
+<text x="686.7" y="398" fill="#1f2a4d" font-size="11" font-weight="700" text-anchor="middle">3V3(OUT) (pin 36)</text>
+<text x="767.0" y="114" fill="#fff" font-size="12.5" font-weight="600" text-anchor="middle">GND</text>
+<rect x="763.0" y="130" width="8" height="14" fill="#9aa3ad"/>
+<path d="M767.0,144 L767.0,228 L820.0,228 L820.0,372" fill="none" stroke="#222222" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="769.6" y="378" width="100.8" height="30" rx="6" fill="#ffd166"/>
+<text x="820.0" y="398" fill="#1f2a4d" font-size="11" font-weight="700" text-anchor="middle">GND (pin 38)</text>
+<text x="1004.5" y="114" fill="#fff" font-size="12.5" font-weight="600" text-anchor="middle">VCC</text>
+<rect x="1000.5" y="130" width="8" height="14" fill="#9aa3ad"/>
+<path d="M1004.5,144 L1004.5,242 L953.3,242 L953.3,372" fill="none" stroke="#d62828" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="884.4" y="378" width="137.8" height="30" rx="6" fill="#ffd166"/>
+<text x="953.3" y="398" fill="#1f2a4d" font-size="11" font-weight="700" text-anchor="middle">3V3(OUT) (pin 36)</text>
+<text x="1114.6" y="114" fill="#fff" font-size="12.5" font-weight="600" text-anchor="middle">GND</text>
+<rect x="1110.6" y="130" width="8" height="14" fill="#9aa3ad"/>
+<path d="M1114.6,144 L1114.6,256 L1086.7,256 L1086.7,372" fill="none" stroke="#222222" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="1036.3" y="378" width="100.8" height="30" rx="6" fill="#ffd166"/>
+<text x="1086.7" y="398" fill="#1f2a4d" font-size="11" font-weight="700" text-anchor="middle">GND (pin 38)</text>
+<text x="1224.8" y="114" fill="#fff" font-size="12.5" font-weight="600" text-anchor="middle">SCL</text>
+<rect x="1220.8" y="130" width="8" height="14" fill="#9aa3ad"/>
+<path d="M1224.8,144 L1224.8,270 L1220.0,270 L1220.0,372" fill="none" stroke="#2a9d3f" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="1173.3" y="378" width="93.4" height="30" rx="6" fill="#ffd166"/>
+<text x="1220.0" y="398" fill="#1f2a4d" font-size="13" font-weight="700" text-anchor="middle">GP5 (pin 7)</text>
+<text x="1335.0" y="114" fill="#fff" font-size="12.5" font-weight="600" text-anchor="middle">SDA</text>
+<rect x="1331.0" y="130" width="8" height="14" fill="#9aa3ad"/>
+<path d="M1335.0,144 L1335.0,284 L1353.3,284 L1353.3,372" fill="none" stroke="#7b2cbf" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="1306.6" y="378" width="93.4" height="30" rx="6" fill="#ffd166"/>
+<text x="1353.3" y="398" fill="#1f2a4d" font-size="13" font-weight="700" text-anchor="middle">GP4 (pin 6)</text>
+<text x="1579.3" y="114" fill="#fff" font-size="12.5" font-weight="600" text-anchor="middle">VCC</text>
+<rect x="1575.3" y="130" width="8" height="14" fill="#9aa3ad"/>
+<path d="M1579.3,144 L1579.3,298 L1486.7,298 L1486.7,372" fill="none" stroke="#f77f00" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="1432.6" y="378" width="108.2" height="30" rx="6" fill="#ffd166"/>
+<text x="1486.7" y="398" fill="#1f2a4d" font-size="11" font-weight="700" text-anchor="middle">VBUS (pin 40)</text>
+<text x="1689.5" y="114" fill="#fff" font-size="12.5" font-weight="600" text-anchor="middle">GND</text>
+<rect x="1685.5" y="130" width="8" height="14" fill="#9aa3ad"/>
+<path d="M1689.5,144 L1689.5,312 L1620.0,312 L1620.0,372" fill="none" stroke="#222222" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="1569.6" y="378" width="100.8" height="30" rx="6" fill="#ffd166"/>
+<text x="1620.0" y="398" fill="#1f2a4d" font-size="11" font-weight="700" text-anchor="middle">GND (pin 38)</text>
+<text x="1799.7" y="114" fill="#fff" font-size="12.5" font-weight="600" text-anchor="middle">IN1 (fan)</text>
+<rect x="1795.7" y="130" width="8" height="14" fill="#9aa3ad"/>
+<path d="M1799.7,144 L1799.7,326 L1753.3,326 L1753.3,372" fill="none" stroke="#f0a500" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="1699.2" y="378" width="108.2" height="30" rx="6" fill="#ffd166"/>
+<text x="1753.3" y="398" fill="#1f2a4d" font-size="11" font-weight="700" text-anchor="middle">GP15 (pin 20)</text>
+<text x="1909.8" y="114" fill="#fff" font-size="12.5" font-weight="600" text-anchor="middle">IN2 (ışık)</text>
+<rect x="1905.8" y="130" width="8" height="14" fill="#9aa3ad"/>
+<path d="M1909.8,144 L1909.8,340 L1886.7,340 L1886.7,372" fill="none" stroke="#1d70b8" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="1832.6" y="378" width="108.2" height="30" rx="6" fill="#ffd166"/>
+<text x="1886.7" y="398" fill="#1f2a4d" font-size="11" font-weight="700" text-anchor="middle">GP16 (pin 21)</text>
+</svg>

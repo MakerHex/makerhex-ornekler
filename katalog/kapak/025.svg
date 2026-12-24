@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" font-family="Segoe UI,Roboto,Arial,sans-serif">
+<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#6a3fb5"/><stop offset="1" stop-color="#2e1a5c"/></linearGradient></defs>
+<rect width="640" height="360" fill="url(#g)"/>
+<text x="40" y="70" fill="#ffffffaa" font-size="22" font-weight="700">025</text>
+<g transform="translate(470,130)"><rect x="-50" y="-10" width="100" height="80" rx="10" fill="#fff"/><path d="M-30,-10 L-30,-35 A30,30 0 0 1 30,-35 L30,-10" stroke="#fff" stroke-width="12" fill="none"/><circle cx="0" cy="25" r="10" fill="#2e1a5c"/><rect x="-4" y="25" width="8" height="25" fill="#2e1a5c"/></g>
+<text x="40" y="290" fill="#fff" font-size="34" font-weight="700">NFC ile kapı kilidi (maket)</text>
+<text x="40" y="326" fill="#e6f2ee" font-size="17">Kayıtlı kartı okutunca kilit 3 saniye açılsın, ekranda &quot;Hoş…</text></svg>
