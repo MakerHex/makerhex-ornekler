@@ -12,8 +12,8 @@ import argparse, glob, hashlib, json, os, shutil, subprocess, sys
 
 KOK = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 KARTLAR = {
-    "esp32":   {"fqbn": "esp32:esp32:esp32", "uzanti": "bin", "desen": "*.ino.merged.bin"},
-    "esp32c3": {"fqbn": "esp32:esp32:esp32c3:CDCOnBoot=cdc", "uzanti": "bin", "desen": "*.ino.merged.bin"},
+    "esp32":   {"fqbn": "esp32:esp32:esp32:PartitionScheme=min_spiffs", "uzanti": "bin", "desen": "*.ino.merged.bin"},
+    "esp32c3": {"fqbn": "esp32:esp32:esp32c3:CDCOnBoot=cdc,PartitionScheme=min_spiffs", "uzanti": "bin", "desen": "*.ino.merged.bin"},
     "esp8266": {"fqbn": "esp8266:esp8266:nodemcuv2", "uzanti": "bin", "desen": "*.ino.bin"},
     "rp2350":  {"fqbn": "rp2040:rp2040:rpipico2w", "uzanti": "uf2", "desen": "*.ino.uf2"},
 }

@@ -42,13 +42,17 @@ jobs:
             https://espressif.github.io/arduino-esp32/package_esp32_index.json \
             https://arduino.esp8266.com/stable/package_esp8266com_index.json \
             https://github.com/earlephilhower/arduino-pico/releases/download/global/package_rp2040_index.json
-          arduino-cli core update-index
+          for deneme in 1 2 3; do arduino-cli core update-index && break; sleep 15; done
           case "${{ matrix.kart }}" in
             esp32|esp32c3) arduino-cli core install esp32:esp32 ;;
             esp8266)       arduino-cli core install esp8266:esp8266 ;;
             rp2350)        arduino-cli core install rp2040:rp2040 ;;
           esac
-          arduino-cli lib install PubSubClient "DHT sensor library" "Adafruit Unified Sensor" OneWire DallasTemperature BH1750
+          for deneme in 1 2 3; do
+            arduino-cli lib install PubSubClient "DHT sensor library" "Adafruit Unified Sensor" OneWire DallasTemperature BH1750 && break
+            echo "Kütüphane indirme hatası, tekrar deneniyor ($deneme)"; sleep 15
+            [ "$deneme" = 3 ] && exit 1
+          done
 
       - name: Derle
         run: python3 scripts/derle.py derle --kart ${{ matrix.kart }} --lib _lib/MakerHex --out out
