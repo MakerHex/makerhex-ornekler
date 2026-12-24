@@ -49,7 +49,7 @@ jobs:
             rp2350)        arduino-cli core install rp2040:rp2040 ;;
           esac
           for deneme in 1 2 3; do
-            arduino-cli lib install PubSubClient "DHT sensor library" "Adafruit Unified Sensor" OneWire DallasTemperature BH1750 && break
+            arduino-cli lib install PubSubClient "DHT sensor library" "Adafruit Unified Sensor" OneWire DallasTemperature BH1750 "SparkFun SCD30 Arduino Library" "Adafruit GFX Library" "Adafruit SSD1306" "Adafruit BusIO" "Adafruit PN532" && break
             echo "Kütüphane indirme hatası, tekrar deneniyor ($deneme)"; sleep 15
             [ "$deneme" = 3 ] && exit 1
           done

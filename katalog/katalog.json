@@ -67,6 +67,30 @@
     "lamba-12v": {
       "name": "5–12 V lamba ya da LED şerit ve adaptörü",
       "short": "Düşük gerilim lamba"
+    },
+    "scd30": {
+      "name": "SCD30 CO₂, sıcaklık ve nem sensörü",
+      "short": "SCD30"
+    },
+    "inmp441": {
+      "name": "INMP441 I2S mikrofon modülü",
+      "short": "INMP441"
+    },
+    "role-2": {
+      "name": "2 kanallı röle modülü (5 V)",
+      "short": "2'li röle"
+    },
+    "oled-ssd1306": {
+      "name": "0,96\" I2C OLED ekran (SSD1306, 128×64)",
+      "short": "OLED ekran"
+    },
+    "pn532": {
+      "name": "PN532 NFC okuyucu (I2C) ve kart/anahtarlık",
+      "short": "PN532 NFC"
+    },
+    "mini-pompa": {
+      "name": "5 V mini su pompası, hortum ve adaptör",
+      "short": "Mini pompa"
     }
   },
   "examples": [
@@ -1716,6 +1740,301 @@
         "example": "013_PIR_Hareket",
         "libs": []
       },
+      "next": "014-scd30-co2-hava-kalitesi",
+      "files": {}
+    },
+    {
+      "id": "014-scd30-co2-hava-kalitesi",
+      "title": "SCD30 ile CO₂ ve hava kalitesi",
+      "summary": "Odadaki karbondioksiti ölç: hava ne zaman ağırlaşıyor, ne zaman pencere açmak gerekiyor, panelde gör.",
+      "level": 2,
+      "minutes": 15,
+      "boards": [
+        "esp32",
+        "esp32c3",
+        "esp8266",
+        "rp2350"
+      ],
+      "parts": [
+        "scd30"
+      ],
+      "needs": [
+        {
+          "part": "scd30",
+          "qty": 1
+        },
+        {
+          "part": "jumper-df",
+          "qty": 4
+        }
+      ],
+      "image": "/firmware/kapak/014.svg",
+      "page": "/ornekler/014-scd30-co2-hava-kalitesi",
+      "learn": [
+        "CO₂ değerinin (ppm) havalandırmayla ilişkisini",
+        "I2C sensörden birden çok değer okumayı"
+      ],
+      "panel": [
+        "CO₂ (ppm, 400…2000)",
+        "Hava durumu: İyi / Orta / Kötü / Çok kötü",
+        "Sıcaklık (°C)",
+        "Nem (%)"
+      ],
+      "wiring": {
+        "common": {
+          "before": "Kabloları kart USB'ye takılı DEĞİLKEN bağla.",
+          "notes": [
+            "SCD30'u 3,3 V'a bağla; 5 V'a bağlarsan SDA/SCL hatları 5 V'a çekilebilir.",
+            "İlk açılışta ölçümün oturması 1–2 dakika sürer. Sensörü nefesinden ve doğrudan güneşten uzak tut.",
+            "Sensör kendini dış hava (≈420 ppm) ile ayarlar; birkaç günde bir pencere açık bir odada çalışması yeterli."
+          ]
+        },
+        "esp32": {
+          "image": "/firmware/sema/014-esp32.svg",
+          "rows": [
+            {
+              "part": "VIN",
+              "board": "3V3",
+              "color": "kırmızı"
+            },
+            {
+              "part": "GND",
+              "board": "GND",
+              "color": "siyah"
+            },
+            {
+              "part": "SCL",
+              "board": "D22",
+              "color": "sarı",
+              "note": "Bazı kartlarda G veya IO ile yazar (ör. G27)"
+            },
+            {
+              "part": "SDA",
+              "board": "D21",
+              "color": "mavi",
+              "note": "Bazı kartlarda G veya IO ile yazar (ör. G27)"
+            }
+          ]
+        },
+        "esp32c3": {
+          "image": "/firmware/sema/014-esp32c3.svg",
+          "rows": [
+            {
+              "part": "VIN",
+              "board": "3.3",
+              "color": "kırmızı"
+            },
+            {
+              "part": "GND",
+              "board": "G",
+              "color": "siyah"
+            },
+            {
+              "part": "SCL",
+              "board": "9",
+              "color": "sarı"
+            },
+            {
+              "part": "SDA",
+              "board": "8",
+              "color": "mavi"
+            }
+          ]
+        },
+        "esp8266": {
+          "image": "/firmware/sema/014-esp8266.svg",
+          "rows": [
+            {
+              "part": "VIN",
+              "board": "3V",
+              "color": "kırmızı",
+              "note": "D1 mini'de 3V3"
+            },
+            {
+              "part": "GND",
+              "board": "G",
+              "color": "siyah"
+            },
+            {
+              "part": "SCL",
+              "board": "D1",
+              "color": "sarı"
+            },
+            {
+              "part": "SDA",
+              "board": "D2",
+              "color": "mavi"
+            }
+          ]
+        },
+        "rp2350": {
+          "image": "/firmware/sema/014-rp2350.svg",
+          "rows": [
+            {
+              "part": "VIN",
+              "board": "3V3(OUT) (pin 36)",
+              "color": "kırmızı"
+            },
+            {
+              "part": "GND",
+              "board": "GND (pin 38)",
+              "color": "siyah"
+            },
+            {
+              "part": "SCL",
+              "board": "GP5 (pin 7)",
+              "color": "sarı"
+            },
+            {
+              "part": "SDA",
+              "board": "GP4 (pin 6)",
+              "color": "mavi"
+            }
+          ]
+        }
+      },
+      "tryIt": "Sensöre yakından birkaç kez nefes ver: CO₂ birkaç saniyede 2000 ppm'in üstüne çıkar, hava durumu \"Çok kötü\" olur.",
+      "troubleshooting": [
+        "Seri Port Ekranı'nda \"SCD30 bulunamadı\" yazıyorsa SDA/SCL'yi ve 3V3'ü kontrol et, kartı yeniden başlat.",
+        "ESP8266'da değer gelmiyorsa kablolar kısa olsun (20 cm'den kısa)."
+      ],
+      "arduino": {
+        "example": "014_SCD30_CO2",
+        "libs": [
+          "SparkFun SCD30 Arduino Library"
+        ]
+      },
+      "next": "015-ses-seviyesi",
+      "files": {}
+    },
+    {
+      "id": "015-ses-seviyesi",
+      "title": "Mikrofonla ortam ses seviyesi",
+      "summary": "INMP441 mikrofonla odanın gürültüsünü desibel olarak ölç; belirlediğin sınır aşılınca panelde uyarı gör.",
+      "level": 2,
+      "minutes": 15,
+      "boards": [
+        "esp32",
+        "esp32c3"
+      ],
+      "parts": [
+        "inmp441"
+      ],
+      "needs": [
+        {
+          "part": "inmp441",
+          "qty": 1
+        },
+        {
+          "part": "jumper-df",
+          "qty": 6
+        }
+      ],
+      "image": "/firmware/kapak/015.svg",
+      "page": "/ornekler/015-ses-seviyesi",
+      "learn": [
+        "Dijital (I2S) mikrofondan ses örneği okumayı",
+        "Ses şiddetinin desibel (dB) ile ölçülmesini"
+      ],
+      "panel": [
+        "Ses seviyesi (dB, 30…100)",
+        "En yüksek ses (son 1 sn)",
+        "Ortam: Sessiz / Normal / Gürültülü / Çok gürültülü",
+        "Uyarı sınırı kaydırıcısı (dB)",
+        "Gürültü uyarısı: Var / Yok"
+      ],
+      "wiring": {
+        "common": {
+          "before": "Kabloları kart USB'ye takılı DEĞİLKEN bağla.",
+          "notes": [
+            "L/R pini GND'ye bağlanır (sol kanal). Boş bırakırsan ses gelmez.",
+            "Bu örnek yalnız ESP32 ve ESP32-C3'te çalışır.",
+            "Değerler yaklaşıktır; ölçüm cihazı yerine geçmez. Karşılaştırmak istersen telefonundaki bir ses ölçer uygulamasıyla DB_DUZELTME değerini ayarla."
+          ]
+        },
+        "esp32": {
+          "image": "/firmware/sema/015-esp32.svg",
+          "rows": [
+            {
+              "part": "VDD",
+              "board": "3V3",
+              "color": "kırmızı"
+            },
+            {
+              "part": "GND",
+              "board": "GND",
+              "color": "siyah"
+            },
+            {
+              "part": "L/R",
+              "board": "GND",
+              "color": "siyah"
+            },
+            {
+              "part": "SCK",
+              "board": "D14",
+              "color": "sarı",
+              "note": "Bazı kartlarda G veya IO ile yazar (ör. G27)"
+            },
+            {
+              "part": "WS",
+              "board": "D13",
+              "color": "mavi",
+              "note": "Bazı kartlarda G veya IO ile yazar (ör. G27)"
+            },
+            {
+              "part": "SD",
+              "board": "D35",
+              "color": "yeşil",
+              "note": "Bazı kartlarda G veya IO ile yazar (ör. G27)"
+            }
+          ]
+        },
+        "esp32c3": {
+          "image": "/firmware/sema/015-esp32c3.svg",
+          "rows": [
+            {
+              "part": "VDD",
+              "board": "3.3",
+              "color": "kırmızı"
+            },
+            {
+              "part": "GND",
+              "board": "G",
+              "color": "siyah"
+            },
+            {
+              "part": "L/R",
+              "board": "G",
+              "color": "siyah"
+            },
+            {
+              "part": "SCK",
+              "board": "0",
+              "color": "sarı"
+            },
+            {
+              "part": "WS",
+              "board": "21",
+              "color": "mavi"
+            },
+            {
+              "part": "SD",
+              "board": "20",
+              "color": "yeşil"
+            }
+          ]
+        }
+      },
+      "tryIt": "Mikrofonun yanında konuş ya da el çırp: ses seviyesi 70–90 dB'ye çıkar. Uyarı sınırını 60 yap, uyarının yandığını gör.",
+      "troubleshooting": [
+        "Değer hep 30 civarında kalıyorsa L/R'nin GND'de olduğunu, SCK/WS/SD kablolarının yerini kontrol et.",
+        "Değer hiç değişmiyorsa VDD'nin 3V3'te olduğunu kontrol et."
+      ],
+      "arduino": {
+        "example": "015_INMP441_SesSeviyesi",
+        "libs": []
+      },
       "next": "016-role-ile-lamba",
       "files": {}
     },
@@ -1858,6 +2177,1242 @@
       ],
       "arduino": {
         "example": "016_RoleIleLamba",
+        "libs": []
+      },
+      "next": "017-iki-kanal-zamanlayici",
+      "files": {}
+    },
+    {
+      "id": "017-iki-kanal-zamanlayici",
+      "title": "2 kanal röle ve zamanlayıcı",
+      "summary": "İki cihazı panelden ayrı ayrı aç kapa; istersen belirlediğin dakika sonra kendiliğinden kapansın.",
+      "level": 3,
+      "minutes": 15,
+      "boards": [
+        "esp32",
+        "esp32c3",
+        "esp8266",
+        "rp2350"
+      ],
+      "parts": [
+        "role-2"
+      ],
+      "needs": [
+        {
+          "part": "role-2",
+          "qty": 1
+        },
+        {
+          "part": "lamba-12v",
+          "qty": 2
+        },
+        {
+          "part": "jumper-df",
+          "qty": 4
+        }
+      ],
+      "image": "/firmware/kapak/017.svg",
+      "page": "/ornekler/017-iki-kanal-zamanlayici",
+      "learn": [
+        "İki çıkışı ayrı ayrı yönetmeyi",
+        "millis() ile zamanlayıcı kurmayı"
+      ],
+      "panel": [
+        "Kanal 1 ve Kanal 2 anahtarları",
+        "Her kanal için süre kaydırıcısı (dakika, 0 = süresiz)",
+        "Kalan süre (dakika)"
+      ],
+      "wiring": {
+        "common": {
+          "before": "Kabloları kart USB'ye takılı DEĞİLKEN bağla.",
+          "notes": [
+            "Her kanalın lambası kendi COM ve NO klemenslerine bağlanır (016 örneğindeki gibi).",
+            "Eğitimde yalnız 5–12 V lamba ya da LED şerit kullan. 230 V bağlantıyı yalnız yetkili bir elektrikçi yapmalı.",
+            "Röle ters çalışıyorsa koddaki ROLE_TERS değerini false yap."
+          ]
+        },
+        "esp32": {
+          "image": "/firmware/sema/017-esp32.svg",
+          "rows": [
+            {
+              "part": "VCC",
+              "board": "VIN",
+              "color": "turuncu",
+              "note": "USB'den beslenirken 5 V verir; bazı kartlarda 5V yazar"
+            },
+            {
+              "part": "GND",
+              "board": "GND",
+              "color": "siyah"
+            },
+            {
+              "part": "IN1",
+              "board": "D26",
+              "color": "sarı",
+              "note": "Bazı kartlarda G veya IO ile yazar (ör. G27)"
+            },
+            {
+              "part": "IN2",
+              "board": "D25",
+              "color": "mavi",
+              "note": "Bazı kartlarda G veya IO ile yazar (ör. G27)"
+            }
+          ]
+        },
+        "esp32c3": {
+          "image": "/firmware/sema/017-esp32c3.svg",
+          "rows": [
+            {
+              "part": "VCC",
+              "board": "5V",
+              "color": "turuncu"
+            },
+            {
+              "part": "GND",
+              "board": "G",
+              "color": "siyah"
+            },
+            {
+              "part": "IN1",
+              "board": "7",
+              "color": "sarı"
+            },
+            {
+              "part": "IN2",
+              "board": "5",
+              "color": "mavi"
+            }
+          ]
+        },
+        "esp8266": {
+          "image": "/firmware/sema/017-esp8266.svg",
+          "rows": [
+            {
+              "part": "VCC",
+              "board": "VIN",
+              "color": "turuncu",
+              "note": "D1 mini'de 5V"
+            },
+            {
+              "part": "GND",
+              "board": "G",
+              "color": "siyah"
+            },
+            {
+              "part": "IN1",
+              "board": "D0",
+              "color": "sarı"
+            },
+            {
+              "part": "IN2",
+              "board": "D6",
+              "color": "mavi"
+            }
+          ]
+        },
+        "rp2350": {
+          "image": "/firmware/sema/017-rp2350.svg",
+          "rows": [
+            {
+              "part": "VCC",
+              "board": "VBUS (pin 40)",
+              "color": "turuncu"
+            },
+            {
+              "part": "GND",
+              "board": "GND (pin 38)",
+              "color": "siyah"
+            },
+            {
+              "part": "IN1",
+              "board": "GP15 (pin 20)",
+              "color": "sarı"
+            },
+            {
+              "part": "IN2",
+              "board": "GP16 (pin 21)",
+              "color": "mavi"
+            }
+          ]
+        }
+      },
+      "tryIt": "Kanal 1 süresini 1 dakika yap, Kanal 1'i aç: kalan süre geri sayar, bir dakika sonra röle kendiliğinden bırakır.",
+      "troubleshooting": [
+        "Röleler tık etmiyorsa VCC'nin 5 V pinde olduğunu kontrol et.",
+        "İki kanal birlikte çekiyorsa IN1 ve IN2 kablolarını kontrol et."
+      ],
+      "arduino": {
+        "example": "017_IkiKanalZamanlayici",
+        "libs": []
+      },
+      "next": "019-termostat",
+      "files": {}
+    },
+    {
+      "id": "019-termostat",
+      "title": "Termostat: sıcaklığa göre röle",
+      "summary": "Hedef sıcaklığı panelden ayarla; oda soğuyunca röle ısıtıcıyı açsın, ısınınca kapatsın.",
+      "level": 3,
+      "minutes": 20,
+      "boards": [
+        "esp32",
+        "esp32c3",
+        "esp8266",
+        "rp2350"
+      ],
+      "parts": [
+        "dht11",
+        "role-1"
+      ],
+      "needs": [
+        {
+          "part": "dht11",
+          "qty": 1
+        },
+        {
+          "part": "role-1",
+          "qty": 1
+        },
+        {
+          "part": "lamba-12v",
+          "qty": 1
+        },
+        {
+          "part": "jumper-df",
+          "qty": 6
+        }
+      ],
+      "image": "/firmware/kapak/019.svg",
+      "page": "/ornekler/019-termostat",
+      "learn": [
+        "Ölçüme göre karar veren bir kontrol döngüsünü",
+        "Histerezis ile rölenin sürekli açıp kapanmasını önlemeyi"
+      ],
+      "panel": [
+        "Sıcaklık (°C)",
+        "Hedef sıcaklık kaydırıcısı (10…35 °C)",
+        "Termostat açık/kapalı anahtarı",
+        "Isıtıcı: Çalışıyor / Durdu"
+      ],
+      "wiring": {
+        "common": {
+          "before": "Kabloları kart USB'ye takılı DEĞİLKEN bağla.",
+          "notes": [
+            "Eğitimde ısıtıcı yerine 12 V bir lamba kullan: lamba yanınca \"ısıtıcı çalışıyor\" demektir.",
+            "Röle, sıcaklık hedefin 0,5 °C altına inince açar, 0,5 °C üstüne çıkınca kapatır.",
+            "Sensör okunamazsa ya da bağlantı koparsa röle kapanır.",
+            "230 V ısıtıcı bağlantısını yalnız yetkili bir elektrikçi yapmalı."
+          ]
+        },
+        "esp32": {
+          "image": "/firmware/sema/019-esp32.svg",
+          "rows": [
+            {
+              "part": "DHT11 VCC",
+              "board": "3V3",
+              "color": "kırmızı"
+            },
+            {
+              "part": "DHT11 DATA",
+              "board": "D4",
+              "color": "sarı",
+              "note": "Bazı kartlarda G veya IO ile yazar (ör. G27)"
+            },
+            {
+              "part": "DHT11 GND",
+              "board": "GND",
+              "color": "siyah"
+            },
+            {
+              "part": "Röle VCC",
+              "board": "VIN",
+              "color": "turuncu",
+              "note": "USB'den beslenirken 5 V verir; bazı kartlarda 5V yazar"
+            },
+            {
+              "part": "Röle IN",
+              "board": "D26",
+              "color": "mavi",
+              "note": "Bazı kartlarda G veya IO ile yazar (ör. G27)"
+            },
+            {
+              "part": "Röle GND",
+              "board": "GND",
+              "color": "siyah"
+            }
+          ]
+        },
+        "esp32c3": {
+          "image": "/firmware/sema/019-esp32c3.svg",
+          "rows": [
+            {
+              "part": "DHT11 VCC",
+              "board": "3.3",
+              "color": "kırmızı"
+            },
+            {
+              "part": "DHT11 DATA",
+              "board": "4",
+              "color": "sarı"
+            },
+            {
+              "part": "DHT11 GND",
+              "board": "G",
+              "color": "siyah"
+            },
+            {
+              "part": "Röle VCC",
+              "board": "5V",
+              "color": "turuncu"
+            },
+            {
+              "part": "Röle IN",
+              "board": "7",
+              "color": "mavi"
+            },
+            {
+              "part": "Röle GND",
+              "board": "G",
+              "color": "siyah"
+            }
+          ]
+        },
+        "esp8266": {
+          "image": "/firmware/sema/019-esp8266.svg",
+          "rows": [
+            {
+              "part": "DHT11 VCC",
+              "board": "3V",
+              "color": "kırmızı",
+              "note": "D1 mini'de 3V3"
+            },
+            {
+              "part": "DHT11 DATA",
+              "board": "D2",
+              "color": "sarı"
+            },
+            {
+              "part": "DHT11 GND",
+              "board": "G",
+              "color": "siyah"
+            },
+            {
+              "part": "Röle VCC",
+              "board": "VIN",
+              "color": "turuncu",
+              "note": "D1 mini'de 5V"
+            },
+            {
+              "part": "Röle IN",
+              "board": "D0",
+              "color": "mavi"
+            },
+            {
+              "part": "Röle GND",
+              "board": "G",
+              "color": "siyah"
+            }
+          ]
+        },
+        "rp2350": {
+          "image": "/firmware/sema/019-rp2350.svg",
+          "rows": [
+            {
+              "part": "DHT11 VCC",
+              "board": "3V3(OUT) (pin 36)",
+              "color": "kırmızı"
+            },
+            {
+              "part": "DHT11 DATA",
+              "board": "GP4 (pin 6)",
+              "color": "sarı"
+            },
+            {
+              "part": "DHT11 GND",
+              "board": "GND (pin 38)",
+              "color": "siyah"
+            },
+            {
+              "part": "Röle VCC",
+              "board": "VBUS (pin 40)",
+              "color": "turuncu"
+            },
+            {
+              "part": "Röle IN",
+              "board": "GP15 (pin 20)",
+              "color": "mavi"
+            },
+            {
+              "part": "Röle GND",
+              "board": "GND (pin 38)",
+              "color": "siyah"
+            }
+          ]
+        }
+      },
+      "tryIt": "Hedefi oda sıcaklığının 2 °C üstüne ayarla: ısıtıcı (lamba) çalışır. Sensörü avucunda ısıt: hedefi geçince durur.",
+      "troubleshooting": [
+        "Sıcaklık gelmiyorsa DHT11'in DATA kablosunu kontrol et.",
+        "Röle hiç çekmiyorsa Termostat anahtarının açık olduğunu kontrol et."
+      ],
+      "arduino": {
+        "example": "019_Termostat",
+        "libs": [
+          "DHT sensor library",
+          "Adafruit Unified Sensor"
+        ]
+      },
+      "next": "020-otomatik-gece-lambasi",
+      "files": {}
+    },
+    {
+      "id": "020-otomatik-gece-lambasi",
+      "title": "Otomatik gece lambası",
+      "summary": "Karanlıkta biri geçince lamba yansın, belirlediğin süre sonra sönsün. Eşik ve süre panelden ayarlanır.",
+      "level": 3,
+      "minutes": 20,
+      "boards": [
+        "esp32",
+        "esp32c3",
+        "esp8266",
+        "rp2350"
+      ],
+      "parts": [
+        "bh1750",
+        "pir",
+        "role-1"
+      ],
+      "needs": [
+        {
+          "part": "bh1750",
+          "qty": 1
+        },
+        {
+          "part": "pir",
+          "qty": 1
+        },
+        {
+          "part": "role-1",
+          "qty": 1
+        },
+        {
+          "part": "lamba-12v",
+          "qty": 1
+        },
+        {
+          "part": "jumper-df",
+          "qty": 10
+        }
+      ],
+      "image": "/firmware/kapak/020.svg",
+      "page": "/ornekler/020-otomatik-gece-lambasi",
+      "learn": [
+        "İki sensörü birlikte kullanarak karar vermeyi",
+        "Otomatik ve elle çalışma modlarını"
+      ],
+      "panel": [
+        "Işık (lx)",
+        "Hareket: Var / Yok",
+        "Lamba durumu",
+        "Otomatik mod anahtarı",
+        "Elle lamba anahtarı",
+        "Karanlık eşiği (lx) ve yanma süresi (sn) kaydırıcıları"
+      ],
+      "wiring": {
+        "common": {
+          "before": "Kabloları kart USB'ye takılı DEĞİLKEN bağla.",
+          "notes": [
+            "GND ve 5 V hatlarını bir breadboard üstünde çoğaltabilirsin.",
+            "PIR açıldıktan sonra 30–60 saniye kendini ayarlar.",
+            "BH1750'yi lambanın ışığı doğrudan düşmeyecek yere koy; yoksa lamba yanınca \"aydınlık\" sanıp söner."
+          ]
+        },
+        "esp32": {
+          "image": "/firmware/sema/020-esp32.svg",
+          "rows": [
+            {
+              "part": "BH1750 VCC",
+              "board": "3V3",
+              "color": "kırmızı"
+            },
+            {
+              "part": "BH1750 GND",
+              "board": "GND",
+              "color": "siyah"
+            },
+            {
+              "part": "BH1750 SCL",
+              "board": "D22",
+              "color": "sarı",
+              "note": "Bazı kartlarda G veya IO ile yazar (ör. G27)"
+            },
+            {
+              "part": "BH1750 SDA",
+              "board": "D21",
+              "color": "mavi",
+              "note": "Bazı kartlarda G veya IO ile yazar (ör. G27)"
+            },
+            {
+              "part": "PIR VCC",
+              "board": "VIN",
+              "color": "turuncu",
+              "note": "USB'den beslenirken 5 V verir; bazı kartlarda 5V yazar"
+            },
+            {
+              "part": "PIR OUT",
+              "board": "D27",
+              "color": "yeşil",
+              "note": "Bazı kartlarda G veya IO ile yazar (ör. G27)"
+            },
+            {
+              "part": "PIR GND",
+              "board": "GND",
+              "color": "siyah"
+            },
+            {
+              "part": "Röle VCC",
+              "board": "VIN",
+              "color": "turuncu",
+              "note": "USB'den beslenirken 5 V verir; bazı kartlarda 5V yazar"
+            },
+            {
+              "part": "Röle IN",
+              "board": "D26",
+              "color": "mor",
+              "note": "Bazı kartlarda G veya IO ile yazar (ör. G27)"
+            },
+            {
+              "part": "Röle GND",
+              "board": "GND",
+              "color": "siyah"
+            }
+          ]
+        },
+        "esp32c3": {
+          "image": "/firmware/sema/020-esp32c3.svg",
+          "rows": [
+            {
+              "part": "BH1750 VCC",
+              "board": "3.3",
+              "color": "kırmızı"
+            },
+            {
+              "part": "BH1750 GND",
+              "board": "G",
+              "color": "siyah"
+            },
+            {
+              "part": "BH1750 SCL",
+              "board": "9",
+              "color": "sarı"
+            },
+            {
+              "part": "BH1750 SDA",
+              "board": "8",
+              "color": "mavi"
+            },
+            {
+              "part": "PIR VCC",
+              "board": "5V",
+              "color": "turuncu"
+            },
+            {
+              "part": "PIR OUT",
+              "board": "3",
+              "color": "yeşil"
+            },
+            {
+              "part": "PIR GND",
+              "board": "G",
+              "color": "siyah"
+            },
+            {
+              "part": "Röle VCC",
+              "board": "5V",
+              "color": "turuncu"
+            },
+            {
+              "part": "Röle IN",
+              "board": "7",
+              "color": "mor"
+            },
+            {
+              "part": "Röle GND",
+              "board": "G",
+              "color": "siyah"
+            }
+          ]
+        },
+        "esp8266": {
+          "image": "/firmware/sema/020-esp8266.svg",
+          "rows": [
+            {
+              "part": "BH1750 VCC",
+              "board": "3V",
+              "color": "kırmızı",
+              "note": "D1 mini'de 3V3"
+            },
+            {
+              "part": "BH1750 GND",
+              "board": "G",
+              "color": "siyah"
+            },
+            {
+              "part": "BH1750 SCL",
+              "board": "D1",
+              "color": "sarı"
+            },
+            {
+              "part": "BH1750 SDA",
+              "board": "D2",
+              "color": "mavi"
+            },
+            {
+              "part": "PIR VCC",
+              "board": "VIN",
+              "color": "turuncu",
+              "note": "D1 mini'de 5V"
+            },
+            {
+              "part": "PIR OUT",
+              "board": "D5",
+              "color": "yeşil"
+            },
+            {
+              "part": "PIR GND",
+              "board": "G",
+              "color": "siyah"
+            },
+            {
+              "part": "Röle VCC",
+              "board": "VIN",
+              "color": "turuncu",
+              "note": "D1 mini'de 5V"
+            },
+            {
+              "part": "Röle IN",
+              "board": "D0",
+              "color": "mor"
+            },
+            {
+              "part": "Röle GND",
+              "board": "G",
+              "color": "siyah"
+            }
+          ]
+        },
+        "rp2350": {
+          "image": "/firmware/sema/020-rp2350.svg",
+          "rows": [
+            {
+              "part": "BH1750 VCC",
+              "board": "3V3(OUT) (pin 36)",
+              "color": "kırmızı"
+            },
+            {
+              "part": "BH1750 GND",
+              "board": "GND (pin 38)",
+              "color": "siyah"
+            },
+            {
+              "part": "BH1750 SCL",
+              "board": "GP5 (pin 7)",
+              "color": "sarı"
+            },
+            {
+              "part": "BH1750 SDA",
+              "board": "GP4 (pin 6)",
+              "color": "mavi"
+            },
+            {
+              "part": "PIR VCC",
+              "board": "VBUS (pin 40)",
+              "color": "turuncu"
+            },
+            {
+              "part": "PIR OUT",
+              "board": "GP14 (pin 19)",
+              "color": "yeşil"
+            },
+            {
+              "part": "PIR GND",
+              "board": "GND (pin 38)",
+              "color": "siyah"
+            },
+            {
+              "part": "Röle VCC",
+              "board": "VBUS (pin 40)",
+              "color": "turuncu"
+            },
+            {
+              "part": "Röle IN",
+              "board": "GP15 (pin 20)",
+              "color": "mor"
+            },
+            {
+              "part": "Röle GND",
+              "board": "GND (pin 38)",
+              "color": "siyah"
+            }
+          ]
+        }
+      },
+      "tryIt": "Karanlık eşiğini oda ışığının üstüne (ör. 500 lx) ayarla, PIR'in önünde elini salla: lamba yanar, süre sonunda söner.",
+      "troubleshooting": [
+        "Lamba hiç yanmıyorsa Otomatik modun açık ve ışığın eşiğin altında olduğunu panelde kontrol et.",
+        "\"BH1750 bulunamadı\" yazıyorsa SDA/SCL'yi kontrol et."
+      ],
+      "arduino": {
+        "example": "020_OtomatikGeceLambasi",
+        "libs": [
+          "BH1750"
+        ]
+      },
+      "next": "021-oled-ekrana-mesaj",
+      "files": {}
+    },
+    {
+      "id": "021-oled-ekrana-mesaj",
+      "title": "OLED ekrana panelden mesaj",
+      "summary": "Panelden yazdığın mesaj kartın küçük OLED ekranında görünsün; yazı boyutunu da panelden seç.",
+      "level": 4,
+      "minutes": 15,
+      "boards": [
+        "esp32",
+        "esp32c3",
+        "esp8266",
+        "rp2350"
+      ],
+      "parts": [
+        "oled-ssd1306"
+      ],
+      "needs": [
+        {
+          "part": "oled-ssd1306",
+          "qty": 1
+        },
+        {
+          "part": "jumper-df",
+          "qty": 4
+        }
+      ],
+      "image": "/firmware/kapak/021.svg",
+      "page": "/ornekler/021-oled-ekrana-mesaj",
+      "learn": [
+        "I2C OLED ekrana yazı yazmayı",
+        "Panelden metin komutu almayı"
+      ],
+      "panel": [
+        "Mesaj kutusu",
+        "Ekrandaki mesaj",
+        "Yazı boyutu kaydırıcısı (1…3)"
+      ],
+      "wiring": {
+        "common": {
+          "before": "Kabloları kart USB'ye takılı DEĞİLKEN bağla.",
+          "notes": [
+            "Bazı OLED modüllerinde pin sırası GND, VCC, SCL, SDA'dır; modülün üstündeki yazıya göre bağla.",
+            "Ekranın yazı tipinde ç, ğ, ı, ö, ş, ü yok; kod bunları c, g, i, o, s, u olarak yazar.",
+            "Ekran adresi çoğunlukla 0x3C'dir; görünmüyorsa koddaki EKRAN_ADRESI'ni 0x3D yap."
+          ]
+        },
+        "esp32": {
+          "image": "/firmware/sema/021-esp32.svg",
+          "rows": [
+            {
+              "part": "VCC",
+              "board": "3V3",
+              "color": "kırmızı"
+            },
+            {
+              "part": "GND",
+              "board": "GND",
+              "color": "siyah"
+            },
+            {
+              "part": "SCL",
+              "board": "D22",
+              "color": "sarı",
+              "note": "Bazı kartlarda G veya IO ile yazar (ör. G27)"
+            },
+            {
+              "part": "SDA",
+              "board": "D21",
+              "color": "mavi",
+              "note": "Bazı kartlarda G veya IO ile yazar (ör. G27)"
+            }
+          ]
+        },
+        "esp32c3": {
+          "image": "/firmware/sema/021-esp32c3.svg",
+          "rows": [
+            {
+              "part": "VCC",
+              "board": "3.3",
+              "color": "kırmızı"
+            },
+            {
+              "part": "GND",
+              "board": "G",
+              "color": "siyah"
+            },
+            {
+              "part": "SCL",
+              "board": "9",
+              "color": "sarı"
+            },
+            {
+              "part": "SDA",
+              "board": "8",
+              "color": "mavi"
+            }
+          ]
+        },
+        "esp8266": {
+          "image": "/firmware/sema/021-esp8266.svg",
+          "rows": [
+            {
+              "part": "VCC",
+              "board": "3V",
+              "color": "kırmızı",
+              "note": "D1 mini'de 3V3"
+            },
+            {
+              "part": "GND",
+              "board": "G",
+              "color": "siyah"
+            },
+            {
+              "part": "SCL",
+              "board": "D1",
+              "color": "sarı"
+            },
+            {
+              "part": "SDA",
+              "board": "D2",
+              "color": "mavi"
+            }
+          ]
+        },
+        "rp2350": {
+          "image": "/firmware/sema/021-rp2350.svg",
+          "rows": [
+            {
+              "part": "VCC",
+              "board": "3V3(OUT) (pin 36)",
+              "color": "kırmızı"
+            },
+            {
+              "part": "GND",
+              "board": "GND (pin 38)",
+              "color": "siyah"
+            },
+            {
+              "part": "SCL",
+              "board": "GP5 (pin 7)",
+              "color": "sarı"
+            },
+            {
+              "part": "SDA",
+              "board": "GP4 (pin 6)",
+              "color": "mavi"
+            }
+          ]
+        }
+      },
+      "tryIt": "Paneldeki Mesaj kutusuna \"Merhaba sınıf\" yaz ve gönder: birkaç saniyede ekranda görünür.",
+      "troubleshooting": [
+        "Ekran tamamen karanlıksa VCC/GND'yi ve EKRAN_ADRESI'ni kontrol et.",
+        "Seri Port Ekranı'nda \"OLED bulunamadı\" yazıyorsa SDA/SCL'yi kontrol et."
+      ],
+      "arduino": {
+        "example": "021_OLED_Mesaj",
+        "libs": [
+          "Adafruit SSD1306",
+          "Adafruit GFX Library"
+        ]
+      },
+      "next": "024-nfc-kart-okuma",
+      "files": {}
+    },
+    {
+      "id": "024-nfc-kart-okuma",
+      "title": "NFC kart okuma ve kayıt",
+      "summary": "NFC kartını ya da anahtarlığını okut: numarası panelde görünsün, kayıtlı kartları tanısın.",
+      "level": 4,
+      "minutes": 20,
+      "boards": [
+        "esp32",
+        "esp32c3",
+        "esp8266",
+        "rp2350"
+      ],
+      "parts": [
+        "pn532"
+      ],
+      "needs": [
+        {
+          "part": "pn532",
+          "qty": 1
+        },
+        {
+          "part": "jumper-df",
+          "qty": 4
+        }
+      ],
+      "image": "/firmware/kapak/024.svg",
+      "page": "/ornekler/024-nfc-kart-okuma",
+      "learn": [
+        "NFC kartların benzersiz numarasını (UID) okumayı",
+        "Kartları kaydedip tanımayı"
+      ],
+      "panel": [
+        "Son okunan kart (UID)",
+        "Kart kayıtlı mı: Evet / Hayır",
+        "Okuma sayısı",
+        "\"Sonraki kartı kaydet\" ve \"Kayıtları sil\" düğmeleri",
+        "Kayıtlı kart sayısı"
+      ],
+      "wiring": {
+        "common": {
+          "before": "Kabloları kart USB'ye takılı DEĞİLKEN bağla.",
+          "notes": [
+            "PN532 kartındaki iki küçük anahtarı I2C konumuna getir: 1. anahtar ON (1), 2. anahtar OFF (0).",
+            "Kartı okuyucunun üstüne 1–3 cm yaklaştır.",
+            "Kayıtlar kartın belleğinde tutulur; kart yeniden başlayınca silinir (en fazla 10 kart)."
+          ]
+        },
+        "esp32": {
+          "image": "/firmware/sema/024-esp32.svg",
+          "rows": [
+            {
+              "part": "VCC",
+              "board": "3V3",
+              "color": "kırmızı"
+            },
+            {
+              "part": "GND",
+              "board": "GND",
+              "color": "siyah"
+            },
+            {
+              "part": "SDA",
+              "board": "D21",
+              "color": "sarı",
+              "note": "Bazı kartlarda G veya IO ile yazar (ör. G27)"
+            },
+            {
+              "part": "SCL",
+              "board": "D22",
+              "color": "mavi",
+              "note": "Bazı kartlarda G veya IO ile yazar (ör. G27)"
+            }
+          ]
+        },
+        "esp32c3": {
+          "image": "/firmware/sema/024-esp32c3.svg",
+          "rows": [
+            {
+              "part": "VCC",
+              "board": "3.3",
+              "color": "kırmızı"
+            },
+            {
+              "part": "GND",
+              "board": "G",
+              "color": "siyah"
+            },
+            {
+              "part": "SDA",
+              "board": "8",
+              "color": "sarı"
+            },
+            {
+              "part": "SCL",
+              "board": "9",
+              "color": "mavi"
+            }
+          ]
+        },
+        "esp8266": {
+          "image": "/firmware/sema/024-esp8266.svg",
+          "rows": [
+            {
+              "part": "VCC",
+              "board": "3V",
+              "color": "kırmızı",
+              "note": "D1 mini'de 3V3"
+            },
+            {
+              "part": "GND",
+              "board": "G",
+              "color": "siyah"
+            },
+            {
+              "part": "SDA",
+              "board": "D2",
+              "color": "sarı"
+            },
+            {
+              "part": "SCL",
+              "board": "D1",
+              "color": "mavi"
+            }
+          ]
+        },
+        "rp2350": {
+          "image": "/firmware/sema/024-rp2350.svg",
+          "rows": [
+            {
+              "part": "VCC",
+              "board": "3V3(OUT) (pin 36)",
+              "color": "kırmızı"
+            },
+            {
+              "part": "GND",
+              "board": "GND (pin 38)",
+              "color": "siyah"
+            },
+            {
+              "part": "SDA",
+              "board": "GP4 (pin 6)",
+              "color": "sarı"
+            },
+            {
+              "part": "SCL",
+              "board": "GP5 (pin 7)",
+              "color": "mavi"
+            }
+          ]
+        }
+      },
+      "tryIt": "\"Sonraki kartı kaydet\"e bas, kartını okut: Kayıtlı \"Evet\" olur. Başka bir kart okut: \"Hayır\" görünür.",
+      "troubleshooting": [
+        "Seri Port Ekranı'nda \"PN532 bulunamadı\" yazıyorsa iki anahtarın I2C konumunda olduğunu ve SDA/SCL'yi kontrol et, kartı yeniden başlat.",
+        "Elinde RC522 okuyucu varsa: bu örnek PN532 içindir; RC522 farklı bağlanır (SPI)."
+      ],
+      "arduino": {
+        "example": "024_NFC_KartOkuma",
+        "libs": [
+          "Adafruit PN532"
+        ]
+      },
+      "next": "028-akilli-saksi",
+      "files": {}
+    },
+    {
+      "id": "028-akilli-saksi",
+      "title": "Akıllı saksı",
+      "summary": "Toprak kuruyunca pompa kendiliğinden sulasın. Sulama eşiğini ve süresini panelden ayarla, istersen elle sula.",
+      "level": 5,
+      "minutes": 45,
+      "boards": [
+        "esp32",
+        "esp32c3",
+        "esp8266",
+        "rp2350"
+      ],
+      "parts": [
+        "toprak-nemi",
+        "role-1",
+        "mini-pompa"
+      ],
+      "needs": [
+        {
+          "part": "toprak-nemi",
+          "qty": 1
+        },
+        {
+          "part": "role-1",
+          "qty": 1
+        },
+        {
+          "part": "mini-pompa",
+          "qty": 1
+        },
+        {
+          "part": "jumper-df",
+          "qty": 6
+        }
+      ],
+      "image": "/firmware/kapak/028.svg",
+      "page": "/ornekler/028-akilli-saksi",
+      "learn": [
+        "Sensöre göre otomatik sulama yapmayı",
+        "Pompanın üst üste çalışmasını bekleme süresiyle önlemeyi"
+      ],
+      "panel": [
+        "Toprak nemi (%)",
+        "Ham değer (ayar için)",
+        "Pompa durumu",
+        "Otomatik sulama anahtarı",
+        "\"Şimdi sula\" düğmesi",
+        "Sulama eşiği (%) ve pompa süresi (sn) kaydırıcıları",
+        "Sulama sayısı"
+      ],
+      "wiring": {
+        "common": {
+          "before": "Kabloları kart USB'ye takılı DEĞİLKEN bağla.",
+          "notes": [
+            "Pompa kendi 5 V adaptöründen beslenir: adaptörün + ucu rölenin COM'una, pompanın + ucu NO'ya, adaptörün − ucu doğrudan pompaya.",
+            "Pompayı kuru çalıştırma; hortumun ucu su haznesinin dibinde olsun.",
+            "Pompa bir sulamadan sonra en az 10 dakika bekler; toprağın suyu emmesi zaman alır.",
+            "Ayar: sensör havadayken ve suya batırılmışken paneldeki ham değeri koddaki KURU ve ISLAK'a yaz."
+          ]
+        },
+        "esp32": {
+          "image": "/firmware/sema/028-esp32.svg",
+          "rows": [
+            {
+              "part": "Toprak nem sensörü AOUT",
+              "board": "D34",
+              "color": "sarı",
+              "note": "Bazı kartlarda G veya IO ile yazar (ör. G27)"
+            },
+            {
+              "part": "Toprak nem sensörü VCC",
+              "board": "3V3",
+              "color": "kırmızı"
+            },
+            {
+              "part": "Toprak nem sensörü GND",
+              "board": "GND",
+              "color": "siyah"
+            },
+            {
+              "part": "Röle VCC",
+              "board": "VIN",
+              "color": "turuncu",
+              "note": "USB'den beslenirken 5 V verir; bazı kartlarda 5V yazar"
+            },
+            {
+              "part": "Röle IN",
+              "board": "D26",
+              "color": "mavi",
+              "note": "Bazı kartlarda G veya IO ile yazar (ör. G27)"
+            },
+            {
+              "part": "Röle GND",
+              "board": "GND",
+              "color": "siyah"
+            }
+          ]
+        },
+        "esp32c3": {
+          "image": "/firmware/sema/028-esp32c3.svg",
+          "rows": [
+            {
+              "part": "Toprak nem sensörü AOUT",
+              "board": "1",
+              "color": "sarı"
+            },
+            {
+              "part": "Toprak nem sensörü VCC",
+              "board": "3.3",
+              "color": "kırmızı"
+            },
+            {
+              "part": "Toprak nem sensörü GND",
+              "board": "G",
+              "color": "siyah"
+            },
+            {
+              "part": "Röle VCC",
+              "board": "5V",
+              "color": "turuncu"
+            },
+            {
+              "part": "Röle IN",
+              "board": "7",
+              "color": "mavi"
+            },
+            {
+              "part": "Röle GND",
+              "board": "G",
+              "color": "siyah"
+            }
+          ]
+        },
+        "esp8266": {
+          "image": "/firmware/sema/028-esp8266.svg",
+          "rows": [
+            {
+              "part": "Toprak nem sensörü AOUT",
+              "board": "A0",
+              "color": "sarı"
+            },
+            {
+              "part": "Toprak nem sensörü VCC",
+              "board": "3V",
+              "color": "kırmızı",
+              "note": "D1 mini'de 3V3"
+            },
+            {
+              "part": "Toprak nem sensörü GND",
+              "board": "G",
+              "color": "siyah"
+            },
+            {
+              "part": "Röle VCC",
+              "board": "VIN",
+              "color": "turuncu",
+              "note": "D1 mini'de 5V"
+            },
+            {
+              "part": "Röle IN",
+              "board": "D0",
+              "color": "mavi"
+            },
+            {
+              "part": "Röle GND",
+              "board": "G",
+              "color": "siyah"
+            }
+          ]
+        },
+        "rp2350": {
+          "image": "/firmware/sema/028-rp2350.svg",
+          "rows": [
+            {
+              "part": "Toprak nem sensörü AOUT",
+              "board": "GP26 (pin 31)",
+              "color": "sarı"
+            },
+            {
+              "part": "Toprak nem sensörü VCC",
+              "board": "3V3(OUT) (pin 36)",
+              "color": "kırmızı"
+            },
+            {
+              "part": "Toprak nem sensörü GND",
+              "board": "GND (pin 38)",
+              "color": "siyah"
+            },
+            {
+              "part": "Röle VCC",
+              "board": "VBUS (pin 40)",
+              "color": "turuncu"
+            },
+            {
+              "part": "Röle IN",
+              "board": "GP15 (pin 20)",
+              "color": "mavi"
+            },
+            {
+              "part": "Röle GND",
+              "board": "GND (pin 38)",
+              "color": "siyah"
+            }
+          ]
+        }
+      },
+      "tryIt": "Sulama eşiğini %60 yap, sensörü havaya kaldır: pompa ayarladığın süre kadar çalışır, sulama sayısı artar.",
+      "troubleshooting": [
+        "Pompa çalışmıyorsa rölenin tık ettiğini dinle; ediyorsa pompanın adaptörünü ve COM/NO bağlantısını kontrol et.",
+        "Pompa sürekli sulamak istiyorsa KURU ve ISLAK ayarını yap; sensör toprağa yeterince gömülü olmayabilir."
+      ],
+      "arduino": {
+        "example": "028_AkilliSaksi",
         "libs": []
       },
       "next": null,

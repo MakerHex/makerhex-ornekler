@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" font-family="Segoe UI,Roboto,Arial,sans-serif">
+<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#b8860b"/><stop offset="1" stop-color="#5c3d0a"/></linearGradient></defs>
+<rect width="640" height="360" fill="url(#g)"/>
+<text x="40" y="70" fill="#ffffffaa" font-size="22" font-weight="700">028</text>
+<g transform="translate(470,130)"><path d="M-55,40 L55,40 L42,95 L-42,95 Z" fill="#c2703d"/><path d="M0,40 C0,0 0,-20 0,-40" stroke="#fff" stroke-width="7"/><path d="M0,-10 C-50,-20 -55,-60 -50,-70 C-20,-65 0,-40 0,-10 Z M0,-25 C45,-35 55,-75 50,-80 C15,-75 0,-50 0,-25 Z" fill="#fff"/><path d="M70,-60 C85,-35 92,-22 92,-10 A22,22 0 0 1 48,-10 C48,-22 55,-35 70,-60 Z" fill="#7fdbff"/></g>
+<text x="40" y="290" fill="#fff" font-size="34" font-weight="700">Akıllı saksı</text>
+<text x="40" y="326" fill="#e6f2ee" font-size="17">Toprak kuruyunca pompa kendiliğinden sulasın. Sulama…</text></svg>
