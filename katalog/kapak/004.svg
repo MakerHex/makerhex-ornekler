@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" font-family="Segoe UI,Roboto,Arial,sans-serif">
+<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0b7a5c"/><stop offset="1" stop-color="#0f4c5c"/></linearGradient></defs>
+<rect width="640" height="360" fill="url(#g)"/>
+<text x="40" y="70" fill="#ffffffaa" font-size="22" font-weight="700">004</text>
+<g transform="translate(470,130)"><rect x="-60" y="-40" width="120" height="80" rx="14" fill="#ffffff33"/><circle cx="0" cy="0" r="28" fill="#fff"/><text x="0" y="78" fill="#fff" font-size="28" font-weight="700" text-anchor="middle">+1</text></g>
+<text x="40" y="290" fill="#fff" font-size="34" font-weight="700">Buton sayacı: kaç kez basıldı?</text>
+<text x="40" y="326" fill="#e6f2ee" font-size="17">Butona her basışını say, panelde anında gör; panelden…</text></svg>

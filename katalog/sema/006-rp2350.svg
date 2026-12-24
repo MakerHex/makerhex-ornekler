@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 400" font-family="Segoe UI,Roboto,Arial,sans-serif">
+<rect width="760" height="400" fill="#ffffff"/>
+<rect x="250.0" y="20" width="260" height="110" rx="12" fill="#3b6fb6"/>
+<text x="380.0" y="54" fill="#fff" font-size="17" font-weight="700" text-anchor="middle">Anahtar / reed</text>
+<rect x="20.0" y="250" width="720" height="120" rx="12" fill="#1f2a4d"/>
+<text x="380.0" y="332" fill="#fff" font-size="19" font-weight="700" text-anchor="middle">Raspberry Pi Pico 2 W</text>
+<text x="380.0" y="356" fill="#c9d3e6" font-size="12.5" text-anchor="middle">Pinlerin karttaki sırası farklıdır; kartın üstünde yazan adlara bak.</text>
+<text x="336.6666666666667" y="114" fill="#fff" font-size="13" font-weight="600" text-anchor="middle">1. bacak</text>
+<rect x="332.6666666666667" y="130" width="8" height="14" fill="#9aa3ad"/>
+<path d="M336.6666666666667,144 L336.6666666666667,160 L260.0,160 L260.0,256" fill="none" stroke="#f0a500" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="204.9" y="262" width="110.2" height="30" rx="6" fill="#ffd166"/>
+<text x="260.0" y="282" fill="#1f2a4d" font-size="11.5" font-weight="700" text-anchor="middle">GP14 (pin 19)</text>
+<text x="423.33333333333337" y="114" fill="#fff" font-size="13" font-weight="600" text-anchor="middle">2. bacak</text>
+<rect x="419.33333333333337" y="130" width="8" height="14" fill="#9aa3ad"/>
+<path d="M423.33333333333337,144 L423.33333333333337,174 L500.0,174 L500.0,256" fill="none" stroke="#222222" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="448.6" y="262" width="102.80000000000001" height="30" rx="6" fill="#ffd166"/>
+<text x="500.0" y="282" fill="#1f2a4d" font-size="11.5" font-weight="700" text-anchor="middle">GND (pin 38)</text>
+</svg>

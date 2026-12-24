@@ -1,0 +1,95 @@
+name: Derle ve yayınla
+
+# Her push ve PR'de bütün örnekleri 4 kartta derler.
+# v ile başlayan bir etiket (ör. v2026.12.1) gönderilince firmware.tar.gz sürüm eki olarak yayınlanır;
+# MakerHex sunucusu scripts/fetch-firmware.sh ile en son sürümü indirir.
+
+on:
+  push:
+    branches: [main]
+    tags: ['v*']
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  derle:
+    name: Derle (${{ matrix.kart }})
+    runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      matrix:
+        kart: [esp32, esp32c3, esp8266, rp2350]
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: MakerHex kütüphanesi
+        run: git clone --depth 1 --branch "$(tr -d '[:space:]' < kutuphane.txt)" https://github.com/MakerHex/makerhex-arduino.git _lib/MakerHex
+
+      - uses: arduino/setup-arduino-cli@v2
+
+      - name: Kart paketi ve kütüphaneler
+        run: |
+          arduino-cli config init
+          arduino-cli config set board_manager.additional_urls \
+            https://espressif.github.io/arduino-esp32/package_esp32_index.json \
+            https://arduino.esp8266.com/stable/package_esp8266com_index.json \
+            https://github.com/earlephilhower/arduino-pico/releases/download/global/package_rp2040_index.json
+          arduino-cli core update-index
+          case "${{ matrix.kart }}" in
+            esp32|esp32c3) arduino-cli core install esp32:esp32 ;;
+            esp8266)       arduino-cli core install esp8266:esp8266 ;;
+            rp2350)        arduino-cli core install rp2040:rp2040 ;;
+          esac
+          arduino-cli lib install PubSubClient "DHT sensor library" "Adafruit Unified Sensor" OneWire DallasTemperature BH1750
+
+      - name: Derle
+        run: python3 scripts/derle.py derle --kart ${{ matrix.kart }} --lib _lib/MakerHex --out out
+
+      - name: Boyut raporu
+        if: always()
+        run: cat out/${{ matrix.kart }}/rapor.txt || true
+
+      - uses: actions/upload-artifact@v4
+        with:
+          name: bin-${{ matrix.kart }}
+          path: out/${{ matrix.kart }}
+          retention-days: 7
+
+  yayinla:
+    name: Sürümü yayınla
+    needs: derle
+    if: startsWith(github.ref, 'refs/tags/v')
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: MakerHex kütüphanesi
+        run: git clone --depth 1 --branch "$(tr -d '[:space:]' < kutuphane.txt)" https://github.com/MakerHex/makerhex-arduino.git _lib/MakerHex
+
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: bin-*
+          path: indirilen
+
+      - name: Paketle
+        env:
+          SURUM: ${{ github.ref_name }}
+        run: |
+          mkdir -p out
+          for d in indirilen/bin-*; do cp -r "$d" "out/${d#indirilen/bin-}"; done
+          python3 scripts/derle.py paketle --lib _lib/MakerHex --bin out --dist dist
+          tar -czf firmware.tar.gz -C dist firmware
+          sha256sum firmware.tar.gz > firmware.tar.gz.sha256
+
+      - name: Sürüm
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh release create "${{ github.ref_name }}" firmware.tar.gz firmware.tar.gz.sha256 dist/firmware/katalog.json \
+            --title "Örnekler ${{ github.ref_name }}" \
+            --notes "Kütüphane $(cat kutuphane.txt). MakerHex sunucusu: scripts/fetch-firmware.sh"

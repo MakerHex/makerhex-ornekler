@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" font-family="Segoe UI,Roboto,Arial,sans-serif">
+<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#1c6dd0"/><stop offset="1" stop-color="#14365f"/></linearGradient></defs>
+<rect width="640" height="360" fill="url(#g)"/>
+<text x="40" y="70" fill="#ffffffaa" font-size="22" font-weight="700">010</text>
+<g transform="translate(470,130)"><path d="M0,-80 C35,-30 55,0 55,30 A55,55 0 0 1 -55,30 C-55,0 -35,-30 0,-80 Z" fill="#fff"/><text x="0" y="45" fill="#1c6dd0" font-size="34" font-weight="700" text-anchor="middle">°C</text></g>
+<text x="40" y="290" fill="#fff" font-size="27" font-weight="700">Su geçirmez sondayla su sıcaklığı</text>
+<text x="40" y="326" fill="#e6f2ee" font-size="17">DS18B20 sondasını suya ya da toprağa daldır; sıcaklığı…</text></svg>

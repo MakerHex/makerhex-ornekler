@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" font-family="Segoe UI,Roboto,Arial,sans-serif">
+<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0b7a5c"/><stop offset="1" stop-color="#0f4c5c"/></linearGradient></defs>
+<rect width="640" height="360" fill="url(#g)"/>
+<text x="40" y="70" fill="#ffffffaa" font-size="22" font-weight="700">006</text>
+<g transform="translate(470,130)"><rect x="-45" y="-75" width="90" height="150" rx="6" fill="none" stroke="#fff" stroke-width="8"/><path d="M-45,-75 L25,-55 L25,95 L-45,75 Z" fill="#ffffff44" stroke="#fff" stroke-width="6"/><circle cx="12" cy="10" r="6" fill="#fff"/></g>
+<text x="40" y="290" fill="#fff" font-size="34" font-weight="700">Kapı ya da pencere açık mı?</text>
+<text x="40" y="326" fill="#e6f2ee" font-size="17">Kapıya bir reed anahtar ve mıknatıs koy; açılınca panelde…</text></svg>
