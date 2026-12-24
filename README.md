@@ -2,7 +2,7 @@
 
 [makerhex.com/ornekler](https://makerhex.com/ornekler) sayfasındaki örneklerin kataloğu, görselleri ve derlenmiş program dosyaları.
 
-- **Kod:** Örneklerin kaynak kodu [MakerHex Arduino kütüphanesinde](https://github.com/MakerHex/makerhex-arduino) (`examples/`). Hangi kütüphane sürümünün derleneceği `kutuphane.txt` dosyasında yazar.
+- **Kod:** Örneklerin kaynak kodu [MakerHex Arduino kütüphanesinde](https://github.com/MakerHex/makerhex-arduino) (`examples/`). Hangi kütüphane sürümünün derleneceği `kutuphane.txt` dosyasında yazar (etiket, dal ya da commit).
 - **Katalog:** `katalog/katalog.json`. Başlık, açıklama, malzemeler, karta göre bağlantı tablosu, panelde ne görüneceği.
 - **Görseller:** `katalog/kapak/` (kapaklar) ve `katalog/sema/` (karta göre bağlantı şemaları).
 
@@ -17,7 +17,7 @@ GitHub Actions her değişiklikte bütün örnekleri dört kartta derler:
 | ESP8266 | `esp8266:esp8266:nodemcuv2` | `.bin` |
 | Raspberry Pi Pico 2 W | `rp2040:rp2040:rpipico2w` | `.uf2` |
 
-`v` ile başlayan bir etiket gönderilince (ör. `v2026.12.1`) `firmware.tar.gz` sürüm eki olarak yayınlanır. İçinde `firmware/katalog.json` (dosya yolları ve SHA-256 değerleri dolu), `bin/`, `kod/`, `kapak/` ve `sema/` bulunur. MakerHex sunucusu bu paketi `scripts/fetch-firmware.sh` ile indirir ve doğrular; tarayıcıdaki "Kartıma yükle" sihirbazı programı buradan yükler.
+GitHub'da yeni bir sürüm (**Releases → Draft a new release**, etiket ör. `v2026.12.1`) yayınlanınca iş akışı `firmware.tar.gz` dosyasını o sürüme ekler. İçinde `firmware/katalog.json` (dosya yolları ve SHA-256 değerleri dolu), `bin/`, `kod/`, `kapak/` ve `sema/` bulunur. MakerHex sunucusu bu paketi `scripts/fetch-firmware.sh` ile indirir ve doğrular; tarayıcıdaki "Kartıma yükle" sihirbazı programı buradan yükler.
 
 Yerelde paketlemek için: `python3 scripts/derle.py --help`.
 

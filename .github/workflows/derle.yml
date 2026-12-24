@@ -1,14 +1,15 @@
 name: Derle ve yayınla
 
 # Her push ve PR'de bütün örnekleri 4 kartta derler.
-# v ile başlayan bir etiket (ör. v2026.12.1) gönderilince firmware.tar.gz sürüm eki olarak yayınlanır;
+# GitHub'da yeni bir sürüm (Release) yayınlanınca firmware.tar.gz o sürüme ek olarak yüklenir;
 # MakerHex sunucusu scripts/fetch-firmware.sh ile en son sürümü indirir.
 
 on:
   push:
     branches: [main]
-    tags: ['v*']
   pull_request:
+  release:
+    types: [published]
   workflow_dispatch:
 
 permissions:
@@ -26,7 +27,11 @@ jobs:
       - uses: actions/checkout@v4
 
       - name: MakerHex kütüphanesi
-        run: git clone --depth 1 --branch "$(tr -d '[:space:]' < kutuphane.txt)" https://github.com/MakerHex/makerhex-arduino.git _lib/MakerHex
+        run: |
+          ref="$(tr -d '[:space:]' < kutuphane.txt)"
+          git init -q _lib/MakerHex
+          git -C _lib/MakerHex fetch -q --depth 1 https://github.com/MakerHex/makerhex-arduino.git "$ref"
+          git -C _lib/MakerHex checkout -q FETCH_HEAD
 
       - uses: arduino/setup-arduino-cli@v2
 
@@ -61,7 +66,7 @@ jobs:
   yayinla:
     name: Sürümü yayınla
     needs: derle
-    if: startsWith(github.ref, 'refs/tags/v')
+    if: github.event_name == 'release'
     runs-on: ubuntu-latest
     permissions:
       contents: write
@@ -69,7 +74,11 @@ jobs:
       - uses: actions/checkout@v4
 
       - name: MakerHex kütüphanesi
-        run: git clone --depth 1 --branch "$(tr -d '[:space:]' < kutuphane.txt)" https://github.com/MakerHex/makerhex-arduino.git _lib/MakerHex
+        run: |
+          ref="$(tr -d '[:space:]' < kutuphane.txt)"
+          git init -q _lib/MakerHex
+          git -C _lib/MakerHex fetch -q --depth 1 https://github.com/MakerHex/makerhex-arduino.git "$ref"
+          git -C _lib/MakerHex checkout -q FETCH_HEAD
 
       - uses: actions/download-artifact@v4
         with:
@@ -78,7 +87,7 @@ jobs:
 
       - name: Paketle
         env:
-          SURUM: ${{ github.ref_name }}
+          SURUM: ${{ github.event.release.tag_name }}
         run: |
           mkdir -p out
           for d in indirilen/bin-*; do cp -r "$d" "out/${d#indirilen/bin-}"; done
@@ -86,10 +95,7 @@ jobs:
           tar -czf firmware.tar.gz -C dist firmware
           sha256sum firmware.tar.gz > firmware.tar.gz.sha256
 
-      - name: Sürüm
+      - name: Sürüme ekle
         env:
           GH_TOKEN: ${{ github.token }}
-        run: |
-          gh release create "${{ github.ref_name }}" firmware.tar.gz firmware.tar.gz.sha256 dist/firmware/katalog.json \
-            --title "Örnekler ${{ github.ref_name }}" \
-            --notes "Kütüphane $(cat kutuphane.txt). MakerHex sunucusu: scripts/fetch-firmware.sh"
+        run: gh release upload "${{ github.event.release.tag_name }}" firmware.tar.gz firmware.tar.gz.sha256 dist/firmware/katalog.json --clobber
