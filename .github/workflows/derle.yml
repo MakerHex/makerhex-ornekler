@@ -22,7 +22,7 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        kart: [esp32, esp32c3, esp8266, rp2350]
+        kart: [esp32, esp32c3, esp32s3, esp8266, rp2350]
     steps:
       - uses: actions/checkout@v4
 
@@ -44,7 +44,7 @@ jobs:
             https://github.com/earlephilhower/arduino-pico/releases/download/global/package_rp2040_index.json
           for deneme in 1 2 3; do arduino-cli core update-index && break; sleep 15; done
           case "${{ matrix.kart }}" in
-            esp32|esp32c3) arduino-cli core install esp32:esp32 ;;
+            esp32|esp32c3|esp32s3) arduino-cli core install esp32:esp32 ;;
             esp8266)       arduino-cli core install esp8266:esp8266 ;;
             rp2350)        arduino-cli core install rp2040:rp2040 ;;
           esac

@@ -15,6 +15,8 @@ KARTLAR = {
     "esp32":   {"fqbn": "esp32:esp32:esp32:PartitionScheme=min_spiffs", "uzanti": "bin", "desen": "*.ino.merged.bin"},
     "esp32c3": {"fqbn": "esp32:esp32:esp32c3:CDCOnBoot=cdc,PartitionScheme=min_spiffs", "uzanti": "bin", "desen": "*.ino.merged.bin"},
     "esp8266": {"fqbn": "esp8266:esp8266:nodemcuv2", "uzanti": "bin", "desen": "*.ino.bin"},
+    # Deneme kartı: katalogda "beta.boards" içinde; site yalnız deneme modunda gösterir.
+    "esp32s3": {"fqbn": "esp32:esp32:esp32s3:FlashSize=16M,PSRAM=opi,PartitionScheme=app3M_fat9M_16MB", "uzanti": "bin", "desen": "*.ino.merged.bin"},
     "rp2350":  {"fqbn": "rp2040:rp2040:rpipico2w", "uzanti": "uf2", "desen": "*.ino.uf2"},
 }
 
@@ -36,9 +38,13 @@ def katalog_oku():
         return json.load(f)
 
 
+def kart_var(ex, kart):
+    return kart in ex.get("boards", []) or kart in (ex.get("beta") or {}).get("boards", [])
+
+
 def derlenecekler(katalog, kart):
     for ex in katalog["examples"]:
-        if ex.get("custom") or not ex.get("arduino") or kart not in ex.get("boards", []):
+        if ex.get("custom") or not ex.get("arduino") or not kart_var(ex, kart):
             continue
         yield ex
 
@@ -108,7 +114,7 @@ def paketle(args):
         dosyalar = {}
         if not ex.get("custom"):
             for kart, k in KARTLAR.items():
-                if kart not in ex.get("boards", []):
+                if not kart_var(ex, kart):
                     continue
                 kaynak = os.path.join(args.bin, kart, f"{ex['id']}.{k['uzanti']}")
                 if not os.path.isfile(kaynak):
