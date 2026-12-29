@@ -387,7 +387,7 @@
           "rows": [
             {
               "part": "S (sinyal)",
-              "board": "6",
+              "board": "8",
               "color": "sarı"
             },
             {
@@ -551,7 +551,7 @@
           "rows": [
             {
               "part": "S (sinyal)",
-              "board": "5",
+              "board": "9",
               "color": "sarı"
             },
             {
@@ -715,8 +715,9 @@
           "rows": [
             {
               "part": "I/O (SIG)",
-              "board": "5",
-              "color": "sarı"
+              "board": "4",
+              "color": "sarı",
+              "note": "Zapikko taşıyıcı kartta J3 DOKUN soketi"
             },
             {
               "part": "VCC",
@@ -858,7 +859,7 @@
           "rows": [
             {
               "part": "1. bacak",
-              "board": "5",
+              "board": "9",
               "color": "sarı"
             },
             {
@@ -1184,7 +1185,7 @@
             },
             {
               "part": "DATA (S)",
-              "board": "4",
+              "board": "2",
               "color": "sarı"
             },
             {
@@ -1352,7 +1353,7 @@
             },
             {
               "part": "Sarı (DATA)",
-              "board": "4",
+              "board": "2",
               "color": "sarı"
             },
             {
@@ -1522,7 +1523,7 @@
             },
             {
               "part": "Sarı (DATA)",
-              "board": "17",
+              "board": "42",
               "color": "sarı"
             },
             {
@@ -1714,13 +1715,15 @@
             },
             {
               "part": "SCL",
-              "board": "9",
-              "color": "sarı"
+              "board": "6",
+              "color": "sarı",
+              "note": "Zapikko taşıyıcı kartta J5 SENSÖR soketi"
             },
             {
               "part": "SDA",
-              "board": "8",
-              "color": "mavi"
+              "board": "5",
+              "color": "mavi",
+              "note": "Zapikko taşıyıcı kartta J5 SENSÖR soketi"
             }
           ]
         }
@@ -2046,7 +2049,7 @@
             },
             {
               "part": "OUT",
-              "board": "5",
+              "board": "9",
               "color": "sarı"
             },
             {
@@ -2238,13 +2241,15 @@
             },
             {
               "part": "SCL",
-              "board": "9",
-              "color": "sarı"
+              "board": "6",
+              "color": "sarı",
+              "note": "Zapikko taşıyıcı kartta J5 SENSÖR soketi"
             },
             {
               "part": "SDA",
-              "board": "8",
-              "color": "mavi"
+              "board": "5",
+              "color": "mavi",
+              "note": "Zapikko taşıyıcı kartta J5 SENSÖR soketi"
             }
           ]
         }
@@ -2407,17 +2412,20 @@
             {
               "part": "SCK",
               "board": "39",
-              "color": "sarı"
+              "color": "sarı",
+              "note": "Zapikko taşıyıcı kartta J4 MİK soketi"
             },
             {
               "part": "WS",
               "board": "40",
-              "color": "mavi"
+              "color": "mavi",
+              "note": "Zapikko taşıyıcı kartta J4 MİK soketi"
             },
             {
               "part": "SD",
               "board": "41",
-              "color": "yeşil"
+              "color": "yeşil",
+              "note": "Zapikko taşıyıcı kartta J4 MİK soketi"
             }
           ]
         }
@@ -2581,7 +2589,7 @@
             },
             {
               "part": "IN",
-              "board": "15",
+              "board": "10",
               "color": "sarı"
             },
             {
@@ -2778,12 +2786,12 @@
             },
             {
               "part": "IN1",
-              "board": "15",
+              "board": "10",
               "color": "sarı"
             },
             {
               "part": "IN2",
-              "board": "6",
+              "board": "8",
               "color": "mavi"
             }
           ]
@@ -2984,13 +2992,15 @@
             },
             {
               "part": "SDA",
-              "board": "8",
-              "color": "sarı"
+              "board": "5",
+              "color": "sarı",
+              "note": "Zapikko taşıyıcı kartta J5 SENSÖR soketi"
             },
             {
               "part": "SCL",
-              "board": "9",
-              "color": "mavi"
+              "board": "6",
+              "color": "mavi",
+              "note": "Zapikko taşıyıcı kartta J5 SENSÖR soketi"
             }
           ]
         }
@@ -3223,7 +3233,7 @@
             },
             {
               "part": "DHT11 DATA",
-              "board": "4",
+              "board": "2",
               "color": "sarı"
             },
             {
@@ -3239,7 +3249,7 @@
             },
             {
               "part": "Röle IN",
-              "board": "15",
+              "board": "10",
               "color": "mavi"
             },
             {
@@ -3576,13 +3586,15 @@
             },
             {
               "part": "BH1750 SCL",
-              "board": "9",
-              "color": "sarı"
+              "board": "6",
+              "color": "sarı",
+              "note": "Zapikko taşıyıcı kartta J5 SENSÖR soketi"
             },
             {
               "part": "BH1750 SDA",
-              "board": "8",
-              "color": "mavi"
+              "board": "5",
+              "color": "mavi",
+              "note": "Zapikko taşıyıcı kartta J5 SENSÖR soketi"
             },
             {
               "part": "PIR VCC",
@@ -3592,7 +3604,7 @@
             },
             {
               "part": "PIR OUT",
-              "board": "5",
+              "board": "9",
               "color": "yeşil"
             },
             {
@@ -3608,7 +3620,7 @@
             },
             {
               "part": "Röle IN",
-              "board": "15",
+              "board": "10",
               "color": "mor"
             },
             {
@@ -3801,13 +3813,15 @@
             },
             {
               "part": "SCL",
-              "board": "9",
-              "color": "sarı"
+              "board": "6",
+              "color": "sarı",
+              "note": "Zapikko taşıyıcı kartta J5 SENSÖR soketi"
             },
             {
               "part": "SDA",
-              "board": "8",
-              "color": "mavi"
+              "board": "5",
+              "color": "mavi",
+              "note": "Zapikko taşıyıcı kartta J5 SENSÖR soketi"
             }
           ]
         }
@@ -4126,27 +4140,32 @@
             {
               "part": "GC9A01 ekran SCL",
               "board": "12",
-              "color": "sarı"
+              "color": "sarı",
+              "note": "Zapikko taşıyıcı kartta J2 EKRAN soketi"
             },
             {
               "part": "GC9A01 ekran SDA",
               "board": "11",
-              "color": "mavi"
+              "color": "mavi",
+              "note": "Zapikko taşıyıcı kartta J2 EKRAN soketi"
             },
             {
               "part": "GC9A01 ekran CS",
-              "board": "10",
-              "color": "yeşil"
+              "board": "13",
+              "color": "yeşil",
+              "note": "Zapikko taşıyıcı kartta J2 EKRAN soketi"
             },
             {
               "part": "GC9A01 ekran DC",
-              "board": "13",
-              "color": "mor"
+              "board": "14",
+              "color": "mor",
+              "note": "Zapikko taşıyıcı kartta J2 EKRAN soketi"
             },
             {
               "part": "GC9A01 ekran RST",
-              "board": "14",
-              "color": "sarı"
+              "board": "21",
+              "color": "sarı",
+              "note": "Zapikko taşıyıcı kartta J2 EKRAN soketi"
             },
             {
               "part": "DHT11 VCC",
@@ -4155,7 +4174,7 @@
             },
             {
               "part": "DHT11 DATA",
-              "board": "4",
+              "board": "2",
               "color": "mavi"
             },
             {
@@ -4317,18 +4336,27 @@
             },
             {
               "part": "BCLK",
-              "board": "39",
-              "color": "sarı"
+              "board": "15",
+              "color": "sarı",
+              "note": "Zapikko taşıyıcı kartta AMFİ soketi"
             },
             {
               "part": "LRC",
-              "board": "40",
-              "color": "mavi"
+              "board": "16",
+              "color": "mavi",
+              "note": "Zapikko taşıyıcı kartta AMFİ soketi"
             },
             {
               "part": "DIN",
-              "board": "7",
-              "color": "yeşil"
+              "board": "17",
+              "color": "yeşil",
+              "note": "Zapikko taşıyıcı kartta AMFİ soketi"
+            },
+            {
+              "part": "MAX98357 SD",
+              "board": "18",
+              "color": "gri",
+              "note": "Yalnız Zapikko taşıyıcı kartta bağlı; devkit'te boş bırakabilirsin"
             }
           ]
         }
@@ -4515,13 +4543,15 @@
             },
             {
               "part": "SDA",
-              "board": "8",
-              "color": "sarı"
+              "board": "5",
+              "color": "sarı",
+              "note": "Zapikko taşıyıcı kartta J5 SENSÖR soketi"
             },
             {
               "part": "SCL",
-              "board": "9",
-              "color": "mavi"
+              "board": "6",
+              "color": "mavi",
+              "note": "Zapikko taşıyıcı kartta J5 SENSÖR soketi"
             }
           ]
         }
@@ -4938,13 +4968,15 @@
             },
             {
               "part": "PN532 SDA",
-              "board": "8",
-              "color": "sarı"
+              "board": "5",
+              "color": "sarı",
+              "note": "Zapikko taşıyıcı kartta J5 SENSÖR soketi"
             },
             {
               "part": "PN532 SCL",
-              "board": "9",
-              "color": "mavi"
+              "board": "6",
+              "color": "mavi",
+              "note": "Zapikko taşıyıcı kartta J5 SENSÖR soketi"
             },
             {
               "part": "OLED VCC",
@@ -4958,13 +4990,15 @@
             },
             {
               "part": "OLED SCL",
-              "board": "9",
-              "color": "yeşil"
+              "board": "6",
+              "color": "yeşil",
+              "note": "Zapikko taşıyıcı kartta J5 SENSÖR soketi"
             },
             {
               "part": "OLED SDA",
-              "board": "8",
-              "color": "mor"
+              "board": "5",
+              "color": "mor",
+              "note": "Zapikko taşıyıcı kartta J5 SENSÖR soketi"
             },
             {
               "part": "Röle VCC",
@@ -4974,7 +5008,7 @@
             },
             {
               "part": "Röle IN",
-              "board": "15",
+              "board": "10",
               "color": "sarı"
             },
             {
@@ -5340,7 +5374,7 @@
             },
             {
               "part": "AM2301 Sarı (DATA)",
-              "board": "4",
+              "board": "2",
               "color": "sarı"
             },
             {
@@ -5360,13 +5394,15 @@
             },
             {
               "part": "BH1750 SCL",
-              "board": "9",
-              "color": "mavi"
+              "board": "6",
+              "color": "mavi",
+              "note": "Zapikko taşıyıcı kartta J5 SENSÖR soketi"
             },
             {
               "part": "BH1750 SDA",
-              "board": "8",
-              "color": "yeşil"
+              "board": "5",
+              "color": "yeşil",
+              "note": "Zapikko taşıyıcı kartta J5 SENSÖR soketi"
             },
             {
               "part": "OLED VCC",
@@ -5380,13 +5416,15 @@
             },
             {
               "part": "OLED SCL",
-              "board": "9",
-              "color": "mor"
+              "board": "6",
+              "color": "mor",
+              "note": "Zapikko taşıyıcı kartta J5 SENSÖR soketi"
             },
             {
               "part": "OLED SDA",
-              "board": "8",
-              "color": "sarı"
+              "board": "5",
+              "color": "sarı",
+              "note": "Zapikko taşıyıcı kartta J5 SENSÖR soketi"
             }
           ]
         }
@@ -5738,27 +5776,29 @@
             },
             {
               "part": "SCD30 SCL",
-              "board": "9",
-              "color": "sarı"
+              "board": "6",
+              "color": "sarı",
+              "note": "Zapikko taşıyıcı kartta J5 SENSÖR soketi"
             },
             {
               "part": "SCD30 SDA",
-              "board": "8",
-              "color": "mavi"
+              "board": "5",
+              "color": "mavi",
+              "note": "Zapikko taşıyıcı kartta J5 SENSÖR soketi"
             },
             {
               "part": "LED'ler Yeşil",
-              "board": "6",
+              "board": "8",
               "color": "yeşil"
             },
             {
               "part": "LED'ler Sarı",
-              "board": "15",
+              "board": "10",
               "color": "mor"
             },
             {
               "part": "LED'ler Kırmızı",
-              "board": "5",
+              "board": "9",
               "color": "sarı"
             },
             {
@@ -6034,7 +6074,7 @@
             },
             {
               "part": "Röle IN",
-              "board": "15",
+              "board": "10",
               "color": "mavi"
             },
             {
@@ -6385,7 +6425,7 @@
             },
             {
               "part": "AM2301 DATA",
-              "board": "4",
+              "board": "2",
               "color": "sarı"
             },
             {
@@ -6420,13 +6460,15 @@
             },
             {
               "part": "BH1750 + OLED SCL",
-              "board": "9",
-              "color": "yeşil"
+              "board": "6",
+              "color": "yeşil",
+              "note": "Zapikko taşıyıcı kartta J5 SENSÖR soketi"
             },
             {
               "part": "BH1750 + OLED SDA",
-              "board": "8",
-              "color": "mor"
+              "board": "5",
+              "color": "mor",
+              "note": "Zapikko taşıyıcı kartta J5 SENSÖR soketi"
             },
             {
               "part": "2'li röle VCC",
@@ -6441,12 +6483,12 @@
             },
             {
               "part": "2'li röle IN1 (fan)",
-              "board": "15",
+              "board": "10",
               "color": "sarı"
             },
             {
               "part": "2'li röle IN2 (ışık)",
-              "board": "6",
+              "board": "8",
               "color": "mavi"
             }
           ]
@@ -6879,7 +6921,7 @@
             },
             {
               "part": "PIR OUT",
-              "board": "5",
+              "board": "9",
               "color": "sarı"
             },
             {
@@ -6889,7 +6931,7 @@
             },
             {
               "part": "Kapı anahtarı Uç 1",
-              "board": "17",
+              "board": "42",
               "color": "mavi"
             },
             {
@@ -6904,7 +6946,7 @@
             },
             {
               "part": "DHT11 DATA",
-              "board": "4",
+              "board": "2",
               "color": "yeşil"
             },
             {
@@ -6924,13 +6966,15 @@
             },
             {
               "part": "PN532 + OLED SDA",
-              "board": "8",
-              "color": "mor"
+              "board": "5",
+              "color": "mor",
+              "note": "Zapikko taşıyıcı kartta J5 SENSÖR soketi"
             },
             {
               "part": "PN532 + OLED SCL",
-              "board": "9",
-              "color": "sarı"
+              "board": "6",
+              "color": "sarı",
+              "note": "Zapikko taşıyıcı kartta J5 SENSÖR soketi"
             },
             {
               "part": "2'li röle VCC",
@@ -6945,12 +6989,12 @@
             },
             {
               "part": "2'li röle IN1 (lamba)",
-              "board": "15",
+              "board": "10",
               "color": "mavi"
             },
             {
               "part": "2'li röle IN2 (fan)",
-              "board": "6",
+              "board": "8",
               "color": "yeşil"
             },
             {
