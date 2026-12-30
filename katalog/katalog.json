@@ -145,7 +145,8 @@
         "esp32",
         "esp32c3",
         "esp8266",
-        "rp2350"
+        "rp2350",
+        "esp32s3"
       ],
       "parts": [],
       "needs": [],
@@ -164,12 +165,7 @@
         "libs": []
       },
       "next": null,
-      "files": {},
-      "beta": {
-        "boards": [
-          "esp32s3"
-        ]
-      }
+      "files": {}
     },
     {
       "id": "001-ilk-baglanti",
@@ -182,7 +178,8 @@
         "esp32",
         "esp32c3",
         "esp8266",
-        "rp2350"
+        "rp2350",
+        "esp32s3"
       ],
       "parts": [],
       "needs": [],
@@ -207,12 +204,7 @@
         "libs": []
       },
       "next": "002-kart-sagligi",
-      "files": {},
-      "beta": {
-        "boards": [
-          "esp32s3"
-        ]
-      }
+      "files": {}
     },
     {
       "id": "002-kart-sagligi",
@@ -224,7 +216,8 @@
         "esp32",
         "esp32c3",
         "esp8266",
-        "rp2350"
+        "rp2350",
+        "esp32s3"
       ],
       "parts": [],
       "needs": [],
@@ -250,12 +243,7 @@
         "libs": []
       },
       "next": "003-led-modulu-parlaklik",
-      "files": {},
-      "beta": {
-        "boards": [
-          "esp32s3"
-        ]
-      }
+      "files": {}
     },
     {
       "id": "003-led-modulu-parlaklik",
@@ -267,7 +255,8 @@
         "esp32",
         "esp32c3",
         "esp8266",
-        "rp2350"
+        "rp2350",
+        "esp32s3"
       ],
       "parts": [
         "led-modul"
@@ -413,12 +402,7 @@
         "libs": []
       },
       "next": "004-buton-sayaci",
-      "files": {},
-      "beta": {
-        "boards": [
-          "esp32s3"
-        ]
-      }
+      "files": {}
     },
     {
       "id": "004-buton-sayaci",
@@ -430,7 +414,8 @@
         "esp32",
         "esp32c3",
         "esp8266",
-        "rp2350"
+        "rp2350",
+        "esp32s3"
       ],
       "parts": [
         "buton-modul"
@@ -577,12 +562,7 @@
         "libs": []
       },
       "next": "005-dokunmatik-anahtar",
-      "files": {},
-      "beta": {
-        "boards": [
-          "esp32s3"
-        ]
-      }
+      "files": {}
     },
     {
       "id": "005-dokunmatik-anahtar",
@@ -594,7 +574,8 @@
         "esp32",
         "esp32c3",
         "esp8266",
-        "rp2350"
+        "rp2350",
+        "esp32s3"
       ],
       "parts": [
         "ttp223"
@@ -741,12 +722,7 @@
         "libs": []
       },
       "next": "006-kapi-pencere-sensoru",
-      "files": {},
-      "beta": {
-        "boards": [
-          "esp32s3"
-        ]
-      }
+      "files": {}
     },
     {
       "id": "006-kapi-pencere-sensoru",
@@ -758,7 +734,8 @@
         "esp32",
         "esp32c3",
         "esp8266",
-        "rp2350"
+        "rp2350",
+        "esp32s3"
       ],
       "parts": [
         "anahtar"
@@ -879,12 +856,7 @@
         "libs": []
       },
       "next": "007-buzzer-uzaktan-zil",
-      "files": {},
-      "beta": {
-        "boards": [
-          "esp32s3"
-        ]
-      }
+      "files": {}
     },
     {
       "id": "007-buzzer-uzaktan-zil",
@@ -896,7 +868,8 @@
         "esp32",
         "esp32c3",
         "esp8266",
-        "rp2350"
+        "rp2350",
+        "esp32s3"
       ],
       "parts": [
         "buzzer"
@@ -1042,12 +1015,7 @@
         "libs": []
       },
       "next": "008-dht11-sicaklik-nem",
-      "files": {},
-      "beta": {
-        "boards": [
-          "esp32s3"
-        ]
-      }
+      "files": {}
     },
     {
       "id": "008-dht11-sicaklik-nem",
@@ -1059,7 +1027,8 @@
         "esp32",
         "esp32c3",
         "esp8266",
-        "rp2350"
+        "rp2350",
+        "esp32s3"
       ],
       "parts": [
         "dht11"
@@ -1209,12 +1178,7 @@
         ]
       },
       "next": "009-am2301-dis-ortam",
-      "files": {},
-      "beta": {
-        "boards": [
-          "esp32s3"
-        ]
-      }
+      "files": {}
     },
     {
       "id": "009-am2301-dis-ortam",
@@ -1226,7 +1190,8 @@
         "esp32",
         "esp32c3",
         "esp8266",
-        "rp2350"
+        "rp2350",
+        "esp32s3"
       ],
       "parts": [
         "am2301"
@@ -1377,12 +1342,7 @@
         ]
       },
       "next": "010-ds18b20-su-sicakligi",
-      "files": {},
-      "beta": {
-        "boards": [
-          "esp32s3"
-        ]
-      }
+      "files": {}
     },
     {
       "id": "010-ds18b20-su-sicakligi",
@@ -1394,7 +1354,8 @@
         "esp32",
         "esp32c3",
         "esp8266",
-        "rp2350"
+        "rp2350",
+        "esp32s3"
       ],
       "parts": [
         "ds18b20"
@@ -1547,12 +1508,7 @@
         ]
       },
       "next": "011-bh1750-isik-siddeti",
-      "files": {},
-      "beta": {
-        "boards": [
-          "esp32s3"
-        ]
-      }
+      "files": {}
     },
     {
       "id": "011-bh1750-isik-siddeti",
@@ -1564,7 +1520,8 @@
         "esp32",
         "esp32c3",
         "esp8266",
-        "rp2350"
+        "rp2350",
+        "esp32s3"
       ],
       "parts": [
         "bh1750"
@@ -1739,12 +1696,7 @@
         ]
       },
       "next": "012-toprak-nemi",
-      "files": {},
-      "beta": {
-        "boards": [
-          "esp32s3"
-        ]
-      }
+      "files": {}
     },
     {
       "id": "012-toprak-nemi",
@@ -1756,7 +1708,8 @@
         "esp32",
         "esp32c3",
         "esp8266",
-        "rp2350"
+        "rp2350",
+        "esp32s3"
       ],
       "parts": [
         "toprak-nemi"
@@ -1903,12 +1856,7 @@
         "libs": []
       },
       "next": "013-pir-hareket-dedektoru",
-      "files": {},
-      "beta": {
-        "boards": [
-          "esp32s3"
-        ]
-      }
+      "files": {}
     },
     {
       "id": "013-pir-hareket-dedektoru",
@@ -1920,7 +1868,8 @@
         "esp32",
         "esp32c3",
         "esp8266",
-        "rp2350"
+        "rp2350",
+        "esp32s3"
       ],
       "parts": [
         "pir"
@@ -2070,12 +2019,7 @@
         "libs": []
       },
       "next": "014-scd30-co2-hava-kalitesi",
-      "files": {},
-      "beta": {
-        "boards": [
-          "esp32s3"
-        ]
-      }
+      "files": {}
     },
     {
       "id": "014-scd30-co2-hava-kalitesi",
@@ -2087,7 +2031,8 @@
         "esp32",
         "esp32c3",
         "esp8266",
-        "rp2350"
+        "rp2350",
+        "esp32s3"
       ],
       "parts": [
         "scd30"
@@ -2266,12 +2211,7 @@
         ]
       },
       "next": "015-ses-seviyesi",
-      "files": {},
-      "beta": {
-        "boards": [
-          "esp32s3"
-        ]
-      }
+      "files": {}
     },
     {
       "id": "015-ses-seviyesi",
@@ -2281,7 +2221,8 @@
       "minutes": 15,
       "boards": [
         "esp32",
-        "esp32c3"
+        "esp32c3",
+        "esp32s3"
       ],
       "parts": [
         "inmp441"
@@ -2440,12 +2381,7 @@
         "libs": []
       },
       "next": "016-role-ile-lamba",
-      "files": {},
-      "beta": {
-        "boards": [
-          "esp32s3"
-        ]
-      }
+      "files": {}
     },
     {
       "id": "016-role-ile-lamba",
@@ -2457,7 +2393,8 @@
         "esp32",
         "esp32c3",
         "esp8266",
-        "rp2350"
+        "rp2350",
+        "esp32s3"
       ],
       "parts": [
         "role-1"
@@ -2610,12 +2547,7 @@
         "libs": []
       },
       "next": "017-iki-kanal-zamanlayici",
-      "files": {},
-      "beta": {
-        "boards": [
-          "esp32s3"
-        ]
-      }
+      "files": {}
     },
     {
       "id": "017-iki-kanal-zamanlayici",
@@ -2627,7 +2559,8 @@
         "esp32",
         "esp32c3",
         "esp8266",
-        "rp2350"
+        "rp2350",
+        "esp32s3"
       ],
       "parts": [
         "role-2"
@@ -2807,12 +2740,7 @@
         "libs": []
       },
       "next": "018-pcf8574-8-kanal",
-      "files": {},
-      "beta": {
-        "boards": [
-          "esp32s3"
-        ]
-      }
+      "files": {}
     },
     {
       "id": "018-pcf8574-8-kanal",
@@ -2824,7 +2752,8 @@
         "esp32",
         "esp32c3",
         "esp8266",
-        "rp2350"
+        "rp2350",
+        "esp32s3"
       ],
       "parts": [
         "pcf8574",
@@ -3015,12 +2944,7 @@
         "libs": []
       },
       "next": "019-termostat",
-      "files": {},
-      "beta": {
-        "boards": [
-          "esp32s3"
-        ]
-      }
+      "files": {}
     },
     {
       "id": "019-termostat",
@@ -3032,7 +2956,8 @@
         "esp32",
         "esp32c3",
         "esp8266",
-        "rp2350"
+        "rp2350",
+        "esp32s3"
       ],
       "parts": [
         "dht11",
@@ -3273,12 +3198,7 @@
         ]
       },
       "next": "020-otomatik-gece-lambasi",
-      "files": {},
-      "beta": {
-        "boards": [
-          "esp32s3"
-        ]
-      }
+      "files": {}
     },
     {
       "id": "020-otomatik-gece-lambasi",
@@ -3290,7 +3210,8 @@
         "esp32",
         "esp32c3",
         "esp8266",
-        "rp2350"
+        "rp2350",
+        "esp32s3"
       ],
       "parts": [
         "bh1750",
@@ -3643,12 +3564,7 @@
         ]
       },
       "next": "021-oled-ekrana-mesaj",
-      "files": {},
-      "beta": {
-        "boards": [
-          "esp32s3"
-        ]
-      }
+      "files": {}
     },
     {
       "id": "021-oled-ekrana-mesaj",
@@ -3660,7 +3576,8 @@
         "esp32",
         "esp32c3",
         "esp8266",
-        "rp2350"
+        "rp2350",
+        "esp32s3"
       ],
       "parts": [
         "oled-ssd1306"
@@ -3839,12 +3756,7 @@
         ]
       },
       "next": "022-gc9a01-yuvarlak-gosterge",
-      "files": {},
-      "beta": {
-        "boards": [
-          "esp32s3"
-        ]
-      }
+      "files": {}
     },
     {
       "id": "022-gc9a01-yuvarlak-gosterge",
@@ -3856,7 +3768,8 @@
         "esp32",
         "esp32c3",
         "esp8266",
-        "rp2350"
+        "rp2350",
+        "esp32s3"
       ],
       "parts": [
         "gc9a01",
@@ -4200,12 +4113,7 @@
         ]
       },
       "next": "023-sesli-uyari-hoparlor",
-      "files": {},
-      "beta": {
-        "boards": [
-          "esp32s3"
-        ]
-      }
+      "files": {}
     },
     {
       "id": "023-sesli-uyari-hoparlor",
@@ -4215,7 +4123,8 @@
       "minutes": 25,
       "boards": [
         "esp32",
-        "esp32c3"
+        "esp32c3",
+        "esp32s3"
       ],
       "parts": [
         "max98357",
@@ -4371,12 +4280,7 @@
         "libs": []
       },
       "next": "024-nfc-kart-okuma",
-      "files": {},
-      "beta": {
-        "boards": [
-          "esp32s3"
-        ]
-      }
+      "files": {}
     },
     {
       "id": "024-nfc-kart-okuma",
@@ -4388,7 +4292,8 @@
         "esp32",
         "esp32c3",
         "esp8266",
-        "rp2350"
+        "rp2350",
+        "esp32s3"
       ],
       "parts": [
         "pn532"
@@ -4568,12 +4473,7 @@
         ]
       },
       "next": "025-nfc-kapi-kilidi",
-      "files": {},
-      "beta": {
-        "boards": [
-          "esp32s3"
-        ]
-      }
+      "files": {}
     },
     {
       "id": "025-nfc-kapi-kilidi",
@@ -4585,7 +4485,8 @@
         "esp32",
         "esp32c3",
         "esp8266",
-        "rp2350"
+        "rp2350",
+        "esp32s3"
       ],
       "parts": [
         "pn532",
@@ -5048,12 +4949,7 @@
         ]
       },
       "next": "026-mini-hava-istasyonu",
-      "files": {},
-      "beta": {
-        "boards": [
-          "esp32s3"
-        ]
-      }
+      "files": {}
     },
     {
       "id": "026-mini-hava-istasyonu",
@@ -5065,7 +4961,8 @@
         "esp32",
         "esp32c3",
         "esp8266",
-        "rp2350"
+        "rp2350",
+        "esp32s3"
       ],
       "parts": [
         "am2301",
@@ -5445,12 +5342,7 @@
         ]
       },
       "next": "027-co2-trafik-lambasi",
-      "files": {},
-      "beta": {
-        "boards": [
-          "esp32s3"
-        ]
-      }
+      "files": {}
     },
     {
       "id": "027-co2-trafik-lambasi",
@@ -5462,7 +5354,8 @@
         "esp32",
         "esp32c3",
         "esp8266",
-        "rp2350"
+        "rp2350",
+        "esp32s3"
       ],
       "parts": [
         "scd30",
@@ -5836,12 +5729,7 @@
         ]
       },
       "next": "028-akilli-saksi",
-      "files": {},
-      "beta": {
-        "boards": [
-          "esp32s3"
-        ]
-      }
+      "files": {}
     },
     {
       "id": "028-akilli-saksi",
@@ -5853,7 +5741,8 @@
         "esp32",
         "esp32c3",
         "esp8266",
-        "rp2350"
+        "rp2350",
+        "esp32s3"
       ],
       "parts": [
         "toprak-nemi",
@@ -6095,12 +5984,7 @@
         "libs": []
       },
       "next": "029-mini-sera",
-      "files": {},
-      "beta": {
-        "boards": [
-          "esp32s3"
-        ]
-      }
+      "files": {}
     },
     {
       "id": "029-mini-sera",
@@ -6111,7 +5995,8 @@
       "boards": [
         "esp32",
         "esp32c3",
-        "rp2350"
+        "rp2350",
+        "esp32s3"
       ],
       "parts": [
         "am2301",
@@ -6510,12 +6395,7 @@
         ]
       },
       "next": "030-akilli-ev-maketi",
-      "files": {},
-      "beta": {
-        "boards": [
-          "esp32s3"
-        ]
-      }
+      "files": {}
     },
     {
       "id": "030-akilli-ev-maketi",
@@ -6526,7 +6406,8 @@
       "boards": [
         "esp32",
         "esp32c3",
-        "rp2350"
+        "rp2350",
+        "esp32s3"
       ],
       "parts": [
         "pir",
@@ -7031,12 +6912,7 @@
         ]
       },
       "next": null,
-      "files": {},
-      "beta": {
-        "boards": [
-          "esp32s3"
-        ]
-      }
+      "files": {}
     }
   ]
 }
